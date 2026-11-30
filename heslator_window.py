@@ -6,7 +6,7 @@ from PySide6.QtUiTools import QUiLoader  # Nástroj pro načtení .ui
 import zdroje_rc
 import os
 from heslator_logic import *
-from heslator_ui import Ui_MainWindow
+from heslator_postrani_ui import Ui_MainWindow
 import pyperclip
 
 
@@ -14,6 +14,7 @@ class Heslator(QMainWindow):
     def __init__(self):
         super().__init__()
         self.Přihlášeno = None
+
         # //------ NAČTENÍ UI + LOAD PROGRAMU------\\
 
         # STARÉ NAČÍTÁNÍ
@@ -31,6 +32,7 @@ class Heslator(QMainWindow):
         # NOVÉ NAČÍTÁNÍ
         self.ui = Ui_MainWindow()
         self.ui.setupUi(self)
+        self.ui.Postrani_menu.setVisible(False)
 
         # //------NAČTENÍ ELEMENTŮ------\\
         self.ui.stackedWidget.setCurrentIndex(0)  # INDEX STRÁNKY
@@ -115,6 +117,7 @@ class Heslator(QMainWindow):
 
     def do_menu(self):
         self.ui.stackedWidget.setCurrentIndex(1)
+        self.ui.Postrani_menu.setVisible(True)
         print("menu")
 
     # //----- FUNKCE JEDNOTLIVÝCH STRÁNEK -----\\
@@ -136,6 +139,7 @@ class Heslator(QMainWindow):
 
             if prihlasen:
                 self.ui.stackedWidget.setCurrentIndex(1)
+                self.ui.Postrani_menu.setVisible(True)
             else:
 
                 self.ui.login_label_poznamka.setText(poznamka)
@@ -145,7 +149,7 @@ class Heslator(QMainWindow):
             # ------7 ZALOŽENÍ ------
 
     def zalozeni(self):
-        print("wadawd")
+
         jmeno = self.ui.zalozeni_lineEdit_jmeno.text().strip()
         heslo = self.ui.zalozeni_lineEdit_heslo.text().strip()
         heslo_2 = self.ui.zalozeni_lineEdit_heslo_znovu.text().strip()
@@ -157,8 +161,11 @@ class Heslator(QMainWindow):
             zl = New_account(jmeno, heslo, heslo_2)
             poznamka = zl.poznamka
             zalozeno = zl.zalozeni
+            self.Přihlášeno = zl.prihlaseno
             if zalozeno:
                 print("Založeno")
+                self.ui.stackedWidget.setCurrentIndex(1)
+                self.ui.Postrani_menu.setVisible(True)
             else:
                 print("nezaloženo")
         # ------1 MENU------

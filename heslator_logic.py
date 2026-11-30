@@ -64,7 +64,7 @@ def encrypt(data: bytes, password=None, key=None, salt=None):  # šifrování
 
 
 # D E Š I F R O V Á N Í
-def decrypt(encrypted_data: bytes, password, key) -> bytes:  # dešifrování
+def decrypt(encrypted_data: bytes, password=None, key=None) -> bytes:  # dešifrování
     # print("desifruji")
     salt = encrypted_data[0:16]
     # print(f"SALT: {salt}")
@@ -129,7 +129,7 @@ def new_data(heslo, user_dir_path):
             "Dark_mode": True,
         },
     }
-    save_data(heslo=heslo, user_dir_path=user_dir_path, data=data)
+    save_data(heslo=heslo, user_dir_path=user_dir_path, data=data, key="", salt="")
     return data, True
 
 
@@ -187,6 +187,7 @@ class New_account:
         self.heslo_2 = heslo_2
         self.zalozeni = False
         self.poznamka = ""
+        self.prihlaseno = object
         self.create_new_account()
 
     def create_new_account(self):
@@ -200,6 +201,8 @@ class New_account:
                 self.data, self.zalozeni = new_data(self.heslo, new_user_dir_path)
                 if self.zalozeni:
                     self.poznamka = "učet byl úspěšně založen"
+                    lg = Login(self.jmeno, self.heslo)
+                    self.prihlaseno = lg.Prihlaseno
                 else:
                     self.poznamka = "nepodařilo se založit účet"
             return self.poznamka, self.zalozeni
