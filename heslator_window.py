@@ -93,32 +93,54 @@ class Heslator(QMainWindow):
         self.ui.stackedWidget.setCurrentIndex(4)
         self.ui.generator_button_menu.clicked.connect(self.do_menu)
         print("generator")
+        self.reset_menu_buttonu()
+        self.ui.menu_button_generator.setStyleSheet(menu_button_disegn_pressed)
 
     def do_rozbor(self):
         self.ui.stackedWidget.setCurrentIndex(2)
         self.ui.rozbor_button_menu.clicked.connect(self.do_menu)
         print("rozbor")
+        self.reset_menu_buttonu
+
+        self.ui.menu_button_rozbor.setStyleSheet(menu_button_disegn_pressed)
 
     def do_info(self):
         self.ui.stackedWidget.setCurrentIndex(5)
         self.ui.info_button_menu.clicked.connect(self.do_menu)
         print("info")
+        self.reset_menu_buttonu()
+        self.ui.menu_button_info.setStyleSheet(menu_button_disegn_pressed)
 
     def do_nastaveni(self):
         self.ui.stackedWidget.setCurrentIndex(6)
         self.ui.nastaveni_button_menu.clicked.connect(self.do_menu)
         print("nastaveni")
+        self.reset_menu_buttonu()
+        self.ui.menu_button_nastaveni.setStyleSheet(menu_button_disegn_pressed)
 
     def do_penezenka(self):
         self.ui.stackedWidget.setCurrentIndex(3)
         self.zobrazit_penezenku()
         self.ui.penezenka_button_menu.clicked.connect(self.do_menu)
         print("penezenka")
+        self.reset_menu_buttonu()
+        self.ui.menu_button_penezenka.setStyleSheet(menu_button_disegn_pressed)
 
     def do_menu(self):
         self.ui.stackedWidget.setCurrentIndex(1)
         self.ui.Postrani_menu.setVisible(True)
         print("menu")
+
+    def reset_menu_buttonu(self):
+        buttony = [
+            self.ui.menu_button_generator,
+            self.ui.menu_button_info,
+            self.ui.menu_button_nastaveni,
+            self.ui.menu_button_penezenka,
+            self.ui.menu_button_rozbor,
+        ]
+        for i in buttony:
+            i.setStyleSheet(menu_button_disegn_default)
 
     # //----- FUNKCE JEDNOTLIVÝCH STRÁNEK -----\\
 
@@ -612,3 +634,38 @@ width:5px;
         print(f"generovani dokonceno mame vylsedek: {vysledek}")
         # ------5 INFO------
         # ------6 NASTAVENÍ------
+
+
+menu_button_disegn_default = """ /* PUSH BUTTON*/
+QPushButton{
+background-color:#494948;
+color:white;
+font-size: 16px;
+}
+QPushButton:hover{
+font-weight:800;
+background-color:#3a3a39;
+}
+
+QPushButton:pressed {
+font-weight:400;
+background-color:#2c2c2b;
+}"""
+
+menu_button_disegn_pressed = """
+        QPushButton{
+background-color:#FF9505;
+color:Black;
+font-size: 16px;
+font-weight: 700;
+}
+QPushButton:hover{
+font-weight:800;
+background-color:#F58F00;
+}
+
+QPushButton:pressed {
+font-weight:400;
+background-color:#E08300;
+}
+"""

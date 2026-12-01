@@ -193,7 +193,7 @@ class Ui_MainWindow(object):
         self.Postrani_menu.setObjectName(u"Postrani_menu")
         self.Postrani_menu.setStyleSheet(u"\n"
 "#Postrani_menu{\n"
-"background-color: #3a3a39;\n"
+"background-color: #494948;\n"
 "\n"
 "}\n"
 "#Postrani_menu > QWidget{\n"
@@ -206,20 +206,22 @@ class Ui_MainWindow(object):
         self.widget_14 = QWidget(self.Postrani_menu)
         self.widget_14.setObjectName(u"widget_14")
         self.widget_14.setStyleSheet(u"#widget_14{\n"
-"border-right: 2px solid black;\n"
-"border-bottom: 2px solid black;\n"
+"border-right: 4px solid #0099CC;\n"
+"border-bottom: 4px solid #0099CC;\n"
+"border-top: 4px solid #5CD6FF;\n"
+"border-left: 4px solid #5CD6FF;\n"
 "border-radius: 8px;\n"
 "}")
         self.verticalLayout_9 = QVBoxLayout(self.widget_14)
         self.verticalLayout_9.setSpacing(40)
         self.verticalLayout_9.setObjectName(u"verticalLayout_9")
-        self.verticalLayout_9.setContentsMargins(10, 10, 10, 10)
+        self.verticalLayout_9.setContentsMargins(10, 40, 10, 40)
         self.widget = QWidget(self.widget_14)
         self.widget.setObjectName(u"widget")
         self.gridLayout_5 = QGridLayout(self.widget)
         self.gridLayout_5.setSpacing(0)
         self.gridLayout_5.setObjectName(u"gridLayout_5")
-        self.gridLayout_5.setContentsMargins(0, 20, 0, 20)
+        self.gridLayout_5.setContentsMargins(0, 10, 0, 10)
         self.menu_button_generator = QPushButton(self.widget)
         self.menu_button_generator.setObjectName(u"menu_button_generator")
         sizePolicy1 = QSizePolicy(QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Preferred)
@@ -238,7 +240,7 @@ class Ui_MainWindow(object):
         self.gridLayout_6 = QGridLayout(self.widget_2)
         self.gridLayout_6.setSpacing(0)
         self.gridLayout_6.setObjectName(u"gridLayout_6")
-        self.gridLayout_6.setContentsMargins(0, 20, 0, 20)
+        self.gridLayout_6.setContentsMargins(0, 10, 0, 10)
         self.menu_button_penezenka = QPushButton(self.widget_2)
         self.menu_button_penezenka.setObjectName(u"menu_button_penezenka")
         sizePolicy1.setHeightForWidth(self.menu_button_penezenka.sizePolicy().hasHeightForWidth())
@@ -254,7 +256,7 @@ class Ui_MainWindow(object):
         self.gridLayout_7 = QGridLayout(self.widget_3)
         self.gridLayout_7.setObjectName(u"gridLayout_7")
         self.gridLayout_7.setHorizontalSpacing(0)
-        self.gridLayout_7.setContentsMargins(0, 20, 0, 20)
+        self.gridLayout_7.setContentsMargins(0, 10, 0, 10)
         self.menu_button_rozbor = QPushButton(self.widget_3)
         self.menu_button_rozbor.setObjectName(u"menu_button_rozbor")
         sizePolicy1.setHeightForWidth(self.menu_button_rozbor.sizePolicy().hasHeightForWidth())
@@ -276,7 +278,7 @@ class Ui_MainWindow(object):
         self.horizontalLayout_9 = QHBoxLayout(self.widget_9)
         self.horizontalLayout_9.setSpacing(0)
         self.horizontalLayout_9.setObjectName(u"horizontalLayout_9")
-        self.horizontalLayout_9.setContentsMargins(0, 20, 0, 20)
+        self.horizontalLayout_9.setContentsMargins(0, 10, 0, 10)
         self.menu_button_info = QPushButton(self.widget_9)
         self.menu_button_info.setObjectName(u"menu_button_info")
         sizePolicy1.setHeightForWidth(self.menu_button_info.sizePolicy().hasHeightForWidth())
@@ -295,7 +297,7 @@ class Ui_MainWindow(object):
         self.horizontalLayout_5 = QHBoxLayout(self.widget_10)
         self.horizontalLayout_5.setSpacing(10)
         self.horizontalLayout_5.setObjectName(u"horizontalLayout_5")
-        self.horizontalLayout_5.setContentsMargins(0, 20, 0, 20)
+        self.horizontalLayout_5.setContentsMargins(0, 10, 0, 10)
         self.toolButton = QToolButton(self.widget_10)
         self.toolButton.setObjectName(u"toolButton")
         sizePolicy.setHeightForWidth(self.toolButton.sizePolicy().hasHeightForWidth())
@@ -320,6 +322,10 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_9.addWidget(self.widget_10)
 
+        self.verticalSpacer = QSpacerItem(20, 40, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
+
+        self.verticalLayout_9.addItem(self.verticalSpacer)
+
 
         self.verticalLayout_46.addWidget(self.widget_14)
 
@@ -337,11 +343,11 @@ class Ui_MainWindow(object):
         self.stackedWidget.setAutoFillBackground(False)
         self.stackedWidget.setStyleSheet(u"\n"
 "#stackedWidget{\n"
-"background-color: #3a3a39;\n"
+"background-color: #494948;\n"
 "\n"
 "}\n"
 "#stackedWidget > QWidget{\n"
-"background-color: #3a3a39;\n"
+"background-color: #494948;\n"
 "\n"
 "}")
         self.log_in = QWidget()
@@ -360,7 +366,11 @@ class Ui_MainWindow(object):
         self.widget_59 = QWidget(self.widget_58)
         self.widget_59.setObjectName(u"widget_59")
         self.widget_59.setStyleSheet(u"#widget_59{\n"
-"\n"
+"    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "    background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
 "}")
@@ -429,6 +439,11 @@ class Ui_MainWindow(object):
 "\n"
 "    background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}")
         self.verticalLayout_5 = QVBoxLayout(self.widget_62)
         self.verticalLayout_5.setObjectName(u"verticalLayout_5")
@@ -454,6 +469,11 @@ class Ui_MainWindow(object):
         self.menu.setStyleSheet(u"#menu > QWidget{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}")
         self.gridLayout_4 = QGridLayout(self.menu)
         self.gridLayout_4.setSpacing(40)
@@ -638,18 +658,23 @@ class Ui_MainWindow(object):
         self.scrollArea_2 = QScrollArea(self.widget_15)
         self.scrollArea_2.setObjectName(u"scrollArea_2")
         self.scrollArea_2.setStyleSheet(u"QScrollArea{\n"
-"background-color:#3a3a39;\n"
+"background-color:#494948;\n"
+"\n"
 "}")
         self.scrollArea_2.setWidgetResizable(True)
         self.scrollAreaWidgetContents_4 = QWidget()
         self.scrollAreaWidgetContents_4.setObjectName(u"scrollAreaWidgetContents_4")
-        self.scrollAreaWidgetContents_4.setGeometry(QRect(0, 0, 345, 830))
+        self.scrollAreaWidgetContents_4.setGeometry(QRect(0, 0, 386, 830))
         self.scrollAreaWidgetContents_4.setStyleSheet(u"#scrollAreaWidgetContents_4 >QWidget{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}\n"
 "#scrollAreaWidgetContents_4 {\n"
-"background-color:#3a3a39;\n"
+"background-color:#494948;\n"
 "}\n"
 "")
         self.verticalLayout_16 = QVBoxLayout(self.scrollAreaWidgetContents_4)
@@ -906,6 +931,15 @@ class Ui_MainWindow(object):
         self.widget_28.setStyleSheet(u"QWidget{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"\n"
+"}\n"
+"#widget_28{\n"
+"\n"
+"    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}")
         self.gridLayout_16 = QGridLayout(self.widget_28)
         self.gridLayout_16.setSpacing(10)
@@ -965,6 +999,11 @@ class Ui_MainWindow(object):
         self.widget_29.setStyleSheet(u"#widget_29{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}")
         self.verticalLayout_17 = QVBoxLayout(self.widget_29)
         self.verticalLayout_17.setSpacing(20)
@@ -996,6 +1035,11 @@ class Ui_MainWindow(object):
         self.widget_20.setStyleSheet(u"#widget_20{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}\n"
 "QPushButton{\n"
 "background-color:#494948;\n"
@@ -1052,7 +1096,7 @@ class Ui_MainWindow(object):
         self.rozbor_historie_scrollArea.setWidgetResizable(True)
         self.scrollAreaWidgetContents = QWidget()
         self.scrollAreaWidgetContents.setObjectName(u"scrollAreaWidgetContents")
-        self.scrollAreaWidgetContents.setGeometry(QRect(0, 0, 16, 16))
+        self.scrollAreaWidgetContents.setGeometry(QRect(0, 0, 245, 237))
         self.scrollAreaWidgetContents.setStyleSheet(u"scrollAreaWidgetContents >QWidget{\n"
 "background-color:black;\n"
 "color:red;\n"
@@ -1104,6 +1148,11 @@ class Ui_MainWindow(object):
         self.widget_26.setStyleSheet(u"#widget_26 >QWidget{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}")
         self.verticalLayout_6 = QVBoxLayout(self.widget_26)
         self.verticalLayout_6.setSpacing(10)
@@ -1308,6 +1357,14 @@ class Ui_MainWindow(object):
         self.widget_36.setStyleSheet(u"QWidget{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"    border-radius: 16px;\n"
+"\n"
+"}\n"
+"#widget_36{\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}")
         self.verticalLayout_24 = QVBoxLayout(self.widget_36)
         self.verticalLayout_24.setSpacing(10)
@@ -1356,7 +1413,7 @@ class Ui_MainWindow(object):
         self.scrollArea.setWidgetResizable(True)
         self.scroll_area_vypis_hesel = QWidget()
         self.scroll_area_vypis_hesel.setObjectName(u"scroll_area_vypis_hesel")
-        self.scroll_area_vypis_hesel.setGeometry(QRect(0, 0, 16, 10000))
+        self.scroll_area_vypis_hesel.setGeometry(QRect(0, 0, 437, 10000))
         sizePolicy3.setHeightForWidth(self.scroll_area_vypis_hesel.sizePolicy().hasHeightForWidth())
         self.scroll_area_vypis_hesel.setSizePolicy(sizePolicy3)
         self.scroll_area_vypis_hesel.setMinimumSize(QSize(0, 10000))
@@ -1407,6 +1464,10 @@ class Ui_MainWindow(object):
         self.widget_45.setStyleSheet(u"#widget_45> QWidget {\n"
 "    background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "\n"
 "}\n"
 "QLabel{\n"
@@ -1442,7 +1503,8 @@ class Ui_MainWindow(object):
 "}\n"
 "/*RADIO BUTTON CSS */\n"
 "QRadioButton{\n"
-"spacing:5px;\n"
+"spacin"
+                        "g:5px;\n"
 "color:black;\n"
 "font-size: 11pt;\n"
 "}\n"
@@ -1450,8 +1512,7 @@ class Ui_MainWindow(object):
 "width: 15px;\n"
 "height:15px;\n"
 "border: 2px solid #3a3a39;\n"
-""
-                        "border-radius: 9px;\n"
+"border-radius: 9px;\n"
 "background-color: #F0F7F4;\n"
 "transition: background-color 400ms ease-in-out, border 400ms ease-in-out;\n"
 "}\n"
@@ -1487,13 +1548,13 @@ class Ui_MainWindow(object):
 "\n"
 "/* 2. Nevypln\u011bn\u00e1 \u010d\u00e1st (vpravo od \u00fachytu) */\n"
 "QSlider::add-page:horizontal {\n"
-"    background: #F0F7F4 ;\n"
+"    backg"
+                        "round: #F0F7F4 ;\n"
 "    border-radius: 2px;\n"
 "}\n"
 "\n"
 "/* 3. Vypln\u011bn\u00e1 \u010d\u00e1st (vlevo od \u00fachytu - ukazuje hodnotu) */\n"
-"Q"
-                        "Slider::sub-page:horizontal {\n"
+"QSlider::sub-page:horizontal {\n"
 "    background: #3a3a39;\n"
 "    border-radius: 3px;\n"
 "}\n"
@@ -1777,6 +1838,10 @@ class Ui_MainWindow(object):
         self.widget_46.setStyleSheet(u"#widget_46{\n"
 "background-color: #05C1FF;\n"
 "border-radius:16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "\n"
 "}\n"
 "")
@@ -1829,6 +1894,10 @@ class Ui_MainWindow(object):
         self.widget_53.setStyleSheet(u"#widget_53 > #widget_55{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}")
         self.gridLayout_20 = QGridLayout(self.widget_53)
         self.gridLayout_20.setObjectName(u"gridLayout_20")
@@ -1840,6 +1909,10 @@ class Ui_MainWindow(object):
         self.widget_54.setStyleSheet(u"#widget_54 > QWidget{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}")
         self.verticalLayout_31 = QVBoxLayout(self.widget_54)
         self.verticalLayout_31.setSpacing(20)
@@ -1939,7 +2012,7 @@ class Ui_MainWindow(object):
         self.scrollArea_3.setWidgetResizable(True)
         self.scrollAreaWidgetContents_2 = QWidget()
         self.scrollAreaWidgetContents_2.setObjectName(u"scrollAreaWidgetContents_2")
-        self.scrollAreaWidgetContents_2.setGeometry(QRect(0, 0, 481, 525))
+        self.scrollAreaWidgetContents_2.setGeometry(QRect(0, 0, 476, 565))
         self.scrollArea_3.setWidget(self.scrollAreaWidgetContents_2)
 
         self.gridLayout_21.addWidget(self.scrollArea_3, 0, 0, 1, 1)
@@ -1959,6 +2032,11 @@ class Ui_MainWindow(object):
 "\n"
 "    background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
+"border-radius: 16px;\n"
 "\n"
 "}")
         self.gridLayout_2 = QGridLayout(self.Nastaveni)
@@ -2046,6 +2124,11 @@ class Ui_MainWindow(object):
         self.widget_66.setStyleSheet(u"#widget_66{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}")
         self.verticalLayout_39 = QVBoxLayout(self.widget_66)
         self.verticalLayout_39.setObjectName(u"verticalLayout_39")
@@ -2135,6 +2218,11 @@ class Ui_MainWindow(object):
         self.widget_67.setStyleSheet(u"#widget_67{\n"
 " background-color: #05C1FF;\n"
 "    border-radius: 16px;\n"
+"    border-radius: 16px;\n"
+"border-right: 2px solid #343432;\n"
+"border-bottom: 2px solid #343432;\n"
+"border-top: 2px solid #71716F;\n"
+"border-left: 2px solid #71716F;\n"
 "}")
         self.verticalLayout_38 = QVBoxLayout(self.widget_67)
         self.verticalLayout_38.setObjectName(u"verticalLayout_38")
@@ -2165,7 +2253,7 @@ class Ui_MainWindow(object):
 
         self.retranslateUi(MainWindow)
 
-        self.stackedWidget.setCurrentIndex(6)
+        self.stackedWidget.setCurrentIndex(7)
 
 
         QMetaObject.connectSlotsByName(MainWindow)
