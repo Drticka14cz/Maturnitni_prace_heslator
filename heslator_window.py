@@ -100,7 +100,7 @@ class Heslator(QMainWindow):
         self.ui.stackedWidget.setCurrentIndex(2)
         self.ui.rozbor_button_menu.clicked.connect(self.do_menu)
         print("rozbor")
-        self.reset_menu_buttonu
+        self.reset_menu_buttonu()
 
         self.ui.menu_button_rozbor.setStyleSheet(menu_button_disegn_pressed)
 
