@@ -6,6 +6,7 @@ from PySide6.QtUiTools import QUiLoader  # Nástroj pro načtení .ui
 import zdroje_rc
 import os
 from heslator_logic import *
+
 from heslator_postrani_ui import Ui_MainWindow
 import pyperclip
 
@@ -19,7 +20,7 @@ class Heslator(QMainWindow):
 
         # STARÉ NAČÍTÁNÍ
         # adresar_skriptu = os.path.dirname(os.path.abspath(__file__))
-        # cesta_k_ui = os.path.join(adresar_skriptu, "heslator.ui")
+        # cesta_k_ui = os.path.join(adresar_skriptu, "heslator_postrani.ui")
         # loader = QUiLoader()
         # ui_soubor = QFile(cesta_k_ui)
         # ui_soubor.open(QFile.ReadOnly)
@@ -91,29 +92,29 @@ class Heslator(QMainWindow):
 
     def do_generator(self):
         self.ui.stackedWidget.setCurrentIndex(4)
-        self.ui.generator_button_menu.clicked.connect(self.do_menu)
+        # self.ui.generator_button_menu.clicked.connect(self.do_menu)
         print("generator")
         self.reset_menu_buttonu()
         self.ui.menu_button_generator.setStyleSheet(menu_button_disegn_pressed)
 
     def do_rozbor(self):
         self.ui.stackedWidget.setCurrentIndex(2)
-        self.ui.rozbor_button_menu.clicked.connect(self.do_menu)
+        # self.ui.rozbor_button_menu.clicked.connect(self.do_menu)
         print("rozbor")
-        self.reset_menu_buttonu
+        self.reset_menu_buttonu()
 
         self.ui.menu_button_rozbor.setStyleSheet(menu_button_disegn_pressed)
 
     def do_info(self):
         self.ui.stackedWidget.setCurrentIndex(5)
-        self.ui.info_button_menu.clicked.connect(self.do_menu)
+        # self.ui.info_button_menu.clicked.connect(self.do_menu)
         print("info")
         self.reset_menu_buttonu()
         self.ui.menu_button_info.setStyleSheet(menu_button_disegn_pressed)
 
     def do_nastaveni(self):
         self.ui.stackedWidget.setCurrentIndex(6)
-        self.ui.nastaveni_button_menu.clicked.connect(self.do_menu)
+        # self.ui.nastaveni_button_menu.clicked.connect(self.do_menu)
         print("nastaveni")
         self.reset_menu_buttonu()
         self.ui.menu_button_nastaveni.setStyleSheet(menu_button_disegn_pressed)
@@ -121,7 +122,7 @@ class Heslator(QMainWindow):
     def do_penezenka(self):
         self.ui.stackedWidget.setCurrentIndex(3)
         self.zobrazit_penezenku()
-        self.ui.penezenka_button_menu.clicked.connect(self.do_menu)
+        # self.ui.penezenka_button_menu.clicked.connect(self.do_menu)
         print("penezenka")
         self.reset_menu_buttonu()
         self.ui.menu_button_penezenka.setStyleSheet(menu_button_disegn_pressed)
@@ -638,34 +639,35 @@ width:5px;
 
 menu_button_disegn_default = """ /* PUSH BUTTON*/
 QPushButton{
-background-color:#494948;
-color:white;
-font-size: 16px;
+background-color:#40403F;
+color:#F5FCF7;
+font-size: 16pt;
+font-weight:600;
 }
 QPushButton:hover{
 font-weight:800;
-background-color:#3a3a39;
+background-color:#71716F;
 }
 
 QPushButton:pressed {
 font-weight:400;
-background-color:#2c2c2b;
+background-color:#343432;
 }"""
 
 menu_button_disegn_pressed = """
         QPushButton{
-background-color:#FF9505;
-color:Black;
-font-size: 16px;
-font-weight: 700;
+background-color:#F3B032;
+color:black;
+font-size: 16pt;
+font-weight:600;
 }
 QPushButton:hover{
 font-weight:800;
-background-color:#F58F00;
+background-color:#f5bc52;
 }
 
 QPushButton:pressed {
 font-weight:400;
-background-color:#E08300;
+background-color:#e5990d;
 }
 """

@@ -197,21 +197,41 @@ class Ui_MainWindow(object):
 "\n"
 "}\n"
 "#Postrani_menu > QWidget{\n"
-"background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
+"background-color: #A7F1A7;\n"
+"\n"
 "\n"
 "}")
         self.verticalLayout_46 = QVBoxLayout(self.Postrani_menu)
         self.verticalLayout_46.setObjectName(u"verticalLayout_46")
+        self.verticalLayout_46.setContentsMargins(0, 0, -1, 0)
         self.widget_14 = QWidget(self.Postrani_menu)
         self.widget_14.setObjectName(u"widget_14")
         self.widget_14.setStyleSheet(u"#widget_14{\n"
-"border-right: 4px solid #0099CC;\n"
-"border-bottom: 4px solid #0099CC;\n"
-"border-top: 4px solid #5CD6FF;\n"
-"border-left: 4px solid #5CD6FF;\n"
-"border-radius: 8px;\n"
-"}")
+"border-right: 4px solid #CAF7CA;\n"
+"/*border-bottom: 4px solid#CAF7CA;*/\n"
+"/*border-top: 4px solid #5CD6FF;*/\n"
+"/*border-left: 4px solid #5CD6FF;*/\n"
+"border-radius:0px;\n"
+"border-top-right-radius: 16px;\n"
+"border-bottom-right-radius: 16px;\n"
+"\n"
+"}\n"
+"QPushButton{\n"
+"background-color:#40403F;\n"
+"color:#F5FCF7;\n"
+"font-size: 16pt;\n"
+"font-weight:600;\n"
+"}\n"
+"QPushButton:hover{\n"
+"font-weight:800;\n"
+"background-color:#71716F;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"font-weight:400;\n"
+"background-color:#343432;\n"
+"}\n"
+"")
         self.verticalLayout_9 = QVBoxLayout(self.widget_14)
         self.verticalLayout_9.setSpacing(40)
         self.verticalLayout_9.setObjectName(u"verticalLayout_9")
@@ -366,13 +386,13 @@ class Ui_MainWindow(object):
         self.widget_59 = QWidget(self.widget_58)
         self.widget_59.setObjectName(u"widget_59")
         self.widget_59.setStyleSheet(u"#widget_59{\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
-"    background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
+"\n"
 "}")
         self.verticalLayout = QVBoxLayout(self.widget_59)
         self.verticalLayout.setSpacing(15)
@@ -436,15 +456,14 @@ class Ui_MainWindow(object):
         self.widget_62 = QWidget(self.widget_58)
         self.widget_62.setObjectName(u"widget_62")
         self.widget_62.setStyleSheet(u"#widget_62{\n"
-"\n"
-"    background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
-"}")
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
+"}\n"
+"")
         self.verticalLayout_5 = QVBoxLayout(self.widget_62)
         self.verticalLayout_5.setObjectName(u"verticalLayout_5")
         self.label_21 = QLabel(self.widget_62)
@@ -664,14 +683,14 @@ class Ui_MainWindow(object):
         self.scrollArea_2.setWidgetResizable(True)
         self.scrollAreaWidgetContents_4 = QWidget()
         self.scrollAreaWidgetContents_4.setObjectName(u"scrollAreaWidgetContents_4")
-        self.scrollAreaWidgetContents_4.setGeometry(QRect(0, 0, 386, 830))
+        self.scrollAreaWidgetContents_4.setGeometry(QRect(0, 0, 377, 830))
         self.scrollAreaWidgetContents_4.setStyleSheet(u"#scrollAreaWidgetContents_4 >QWidget{\n"
-" background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
 "}\n"
 "#scrollAreaWidgetContents_4 {\n"
 "background-color:#494948;\n"
@@ -926,84 +945,15 @@ class Ui_MainWindow(object):
         self.verticalLayout_11.setSpacing(20)
         self.verticalLayout_11.setObjectName(u"verticalLayout_11")
         self.verticalLayout_11.setContentsMargins(0, 0, 0, 0)
-        self.widget_28 = QWidget(self.widget_21)
-        self.widget_28.setObjectName(u"widget_28")
-        self.widget_28.setStyleSheet(u"QWidget{\n"
-" background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"\n"
-"}\n"
-"#widget_28{\n"
-"\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
-"}")
-        self.gridLayout_16 = QGridLayout(self.widget_28)
-        self.gridLayout_16.setSpacing(10)
-        self.gridLayout_16.setObjectName(u"gridLayout_16")
-        self.gridLayout_16.setContentsMargins(10, 10, 10, 10)
-        self.rozbor_button_menu = QPushButton(self.widget_28)
-        self.rozbor_button_menu.setObjectName(u"rozbor_button_menu")
-        self.rozbor_button_menu.setMinimumSize(QSize(35, 35))
-        self.rozbor_button_menu.setStyleSheet(u"QPushButton{\n"
-"background-color:#494948;\n"
-"color:white;\n"
-"font-size: 16px;\n"
-"font-weight:800;\n"
-"border: 5px solid  #3a3a39;\n"
-"border-radius: 10px;\n"
-"\n"
-"}\n"
-"QPushButton:hover{\n"
-"font-weight:1600;\n"
-"background-color:#3a3a39;\n"
-"\n"
-"\n"
-"}\n"
-"\n"
-"QPushButton:pressed {\n"
-"font-weight:400;\n"
-"background-color:#2c2c2b;\n"
-"\n"
-"\n"
-"}")
-
-        self.gridLayout_16.addWidget(self.rozbor_button_menu, 1, 0, 1, 1)
-
-        self.widget_30 = QWidget(self.widget_28)
-        self.widget_30.setObjectName(u"widget_30")
-        self.horizontalLayout_14 = QHBoxLayout(self.widget_30)
-        self.horizontalLayout_14.setObjectName(u"horizontalLayout_14")
-        self.label_5 = QLabel(self.widget_30)
-        self.label_5.setObjectName(u"label_5")
-        self.label_5.setStyleSheet(u"QLabel{\n"
-"color:black	;\n"
-"	font: 500 18pt \"Verdana\";\n"
-"}")
-
-        self.horizontalLayout_14.addWidget(self.label_5, 0, Qt.AlignmentFlag.AlignHCenter)
-
-
-        self.gridLayout_16.addWidget(self.widget_30, 1, 1, 1, 1)
-
-        self.gridLayout_16.setColumnStretch(0, 1)
-        self.gridLayout_16.setColumnStretch(1, 5)
-
-        self.verticalLayout_11.addWidget(self.widget_28, 0, Qt.AlignmentFlag.AlignTop)
-
         self.widget_29 = QWidget(self.widget_21)
         self.widget_29.setObjectName(u"widget_29")
         self.widget_29.setStyleSheet(u"#widget_29{\n"
-" background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
 "}")
         self.verticalLayout_17 = QVBoxLayout(self.widget_29)
         self.verticalLayout_17.setSpacing(20)
@@ -1022,8 +972,7 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_11.addWidget(self.widget_29)
 
-        self.verticalLayout_11.setStretch(0, 1)
-        self.verticalLayout_11.setStretch(1, 5)
+        self.verticalLayout_11.setStretch(0, 5)
 
         self.verticalLayout_10.addWidget(self.widget_21)
 
@@ -1033,13 +982,12 @@ class Ui_MainWindow(object):
         self.widget_20 = QWidget(self.widget_18)
         self.widget_20.setObjectName(u"widget_20")
         self.widget_20.setStyleSheet(u"#widget_20{\n"
-" background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
 "}\n"
 "QPushButton{\n"
 "background-color:#494948;\n"
@@ -1096,7 +1044,7 @@ class Ui_MainWindow(object):
         self.rozbor_historie_scrollArea.setWidgetResizable(True)
         self.scrollAreaWidgetContents = QWidget()
         self.scrollAreaWidgetContents.setObjectName(u"scrollAreaWidgetContents")
-        self.scrollAreaWidgetContents.setGeometry(QRect(0, 0, 245, 237))
+        self.scrollAreaWidgetContents.setGeometry(QRect(0, 0, 238, 252))
         self.scrollAreaWidgetContents.setStyleSheet(u"scrollAreaWidgetContents >QWidget{\n"
 "background-color:black;\n"
 "color:red;\n"
@@ -1146,66 +1094,17 @@ class Ui_MainWindow(object):
         self.widget_26 = QWidget(self.background)
         self.widget_26.setObjectName(u"widget_26")
         self.widget_26.setStyleSheet(u"#widget_26 >QWidget{\n"
-" background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
 "}")
         self.verticalLayout_6 = QVBoxLayout(self.widget_26)
-        self.verticalLayout_6.setSpacing(10)
+        self.verticalLayout_6.setSpacing(0)
         self.verticalLayout_6.setObjectName(u"verticalLayout_6")
-        self.verticalLayout_6.setContentsMargins(10, 10, 10, 10)
-        self.widget_38 = QWidget(self.widget_26)
-        self.widget_38.setObjectName(u"widget_38")
-        self.horizontalLayout_19 = QHBoxLayout(self.widget_38)
-        self.horizontalLayout_19.setSpacing(10)
-        self.horizontalLayout_19.setObjectName(u"horizontalLayout_19")
-        self.horizontalLayout_19.setContentsMargins(10, 10, 10, 10)
-        self.penezenka_button_menu = QPushButton(self.widget_38)
-        self.penezenka_button_menu.setObjectName(u"penezenka_button_menu")
-        self.penezenka_button_menu.setMinimumSize(QSize(35, 35))
-        self.penezenka_button_menu.setStyleSheet(u"QPushButton{\n"
-"background-color:#494948;\n"
-"color:white;\n"
-"font-size: 16px;\n"
-"font-weight:800;\n"
-"border: 5px solid  #3a3a39;\n"
-"border-radius: 10px;\n"
-"\n"
-"}\n"
-"QPushButton:hover{\n"
-"font-weight:1600;\n"
-"background-color:#3a3a39;\n"
-"\n"
-"\n"
-"}\n"
-"\n"
-"QPushButton:pressed {\n"
-"font-weight:400;\n"
-"background-color:#2c2c2b;\n"
-"\n"
-"\n"
-"}")
-
-        self.horizontalLayout_19.addWidget(self.penezenka_button_menu)
-
-        self.label_11 = QLabel(self.widget_38)
-        self.label_11.setObjectName(u"label_11")
-        self.label_11.setStyleSheet(u"QLabel{\n"
-"color:black	;\n"
-"	font: 500 18pt \"Verdana\";\n"
-"}")
-
-        self.horizontalLayout_19.addWidget(self.label_11, 0, Qt.AlignmentFlag.AlignHCenter)
-
-        self.horizontalLayout_19.setStretch(0, 1)
-        self.horizontalLayout_19.setStretch(1, 10)
-
-        self.verticalLayout_6.addWidget(self.widget_38)
-
+        self.verticalLayout_6.setContentsMargins(0, 0, 0, 0)
         self.widget_37 = QWidget(self.widget_26)
         self.widget_37.setObjectName(u"widget_37")
         self.verticalLayout_23 = QVBoxLayout(self.widget_37)
@@ -1347,24 +1246,24 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_6.addWidget(self.widget_37)
 
-        self.verticalLayout_6.setStretch(0, 1)
-        self.verticalLayout_6.setStretch(1, 20)
+        self.verticalLayout_6.setStretch(0, 20)
 
         self.gridLayout_15.addWidget(self.widget_26, 0, 0, 1, 1)
 
         self.widget_36 = QWidget(self.background)
         self.widget_36.setObjectName(u"widget_36")
         self.widget_36.setStyleSheet(u"QWidget{\n"
-" background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"    border-radius: 16px;\n"
+"background-color: #ABDFF5;\n"
+"\n"
 "\n"
 "}\n"
 "#widget_36{\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
 "}")
         self.verticalLayout_24 = QVBoxLayout(self.widget_36)
         self.verticalLayout_24.setSpacing(10)
@@ -1413,7 +1312,7 @@ class Ui_MainWindow(object):
         self.scrollArea.setWidgetResizable(True)
         self.scroll_area_vypis_hesel = QWidget()
         self.scroll_area_vypis_hesel.setObjectName(u"scroll_area_vypis_hesel")
-        self.scroll_area_vypis_hesel.setGeometry(QRect(0, 0, 437, 10000))
+        self.scroll_area_vypis_hesel.setGeometry(QRect(0, 0, 426, 10000))
         sizePolicy3.setHeightForWidth(self.scroll_area_vypis_hesel.sizePolicy().hasHeightForWidth())
         self.scroll_area_vypis_hesel.setSizePolicy(sizePolicy3)
         self.scroll_area_vypis_hesel.setMinimumSize(QSize(0, 10000))
@@ -1451,7 +1350,7 @@ class Ui_MainWindow(object):
         self.widget_44 = QWidget(self.generator)
         self.widget_44.setObjectName(u"widget_44")
         self.widget_44.setStyleSheet(u"#widget_44{\n"
-"background-color: #3a3a39;\n"
+"background-color: #494948;\n"
 "}")
         self.gridLayout_17 = QGridLayout(self.widget_44)
         self.gridLayout_17.setObjectName(u"gridLayout_17")
@@ -1462,12 +1361,14 @@ class Ui_MainWindow(object):
         self.widget_45.setObjectName(u"widget_45")
         self.widget_45.setMinimumSize(QSize(300, 500))
         self.widget_45.setStyleSheet(u"#widget_45> QWidget {\n"
-"    background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
+"\n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
+"\n"
 "\n"
 "}\n"
 "QLabel{\n"
@@ -1487,7 +1388,7 @@ class Ui_MainWindow(object):
 "    height: 15px;\n"
 "    border: 2px solid #3a3a39;\n"
 "    border-radius: 4px;\n"
-"    transition: width 400ms ease-in-out, height 400ms ease-in-out, border 400ms ease-in-out;\n"
+"  \n"
 "}\n"
 "QCheckBox::indicator:hover {\n"
 "    width: 19px;         \n"
@@ -1503,18 +1404,18 @@ class Ui_MainWindow(object):
 "}\n"
 "/*RADIO BUTTON CSS */\n"
 "QRadioButton{\n"
-"spacin"
-                        "g:5px;\n"
+"spacing:5px;\n"
 "color:black;\n"
 "font-size: 11pt;\n"
 "}\n"
 "QRadioButton::indicator{\n"
-"width: 15px;\n"
+"widt"
+                        "h: 15px;\n"
 "height:15px;\n"
 "border: 2px solid #3a3a39;\n"
 "border-radius: 9px;\n"
 "background-color: #F0F7F4;\n"
-"transition: background-color 400ms ease-in-out, border 400ms ease-in-out;\n"
+"\n"
 "}\n"
 "QRadioButton:indicator:hover{\n"
 "border-color:none\n"
@@ -1548,13 +1449,13 @@ class Ui_MainWindow(object):
 "\n"
 "/* 2. Nevypln\u011bn\u00e1 \u010d\u00e1st (vpravo od \u00fachytu) */\n"
 "QSlider::add-page:horizontal {\n"
-"    backg"
-                        "round: #F0F7F4 ;\n"
+"    background: #F0F7F4 ;\n"
 "    border-radius: 2px;\n"
 "}\n"
 "\n"
 "/* 3. Vypln\u011bn\u00e1 \u010d\u00e1st (vlevo od \u00fachytu - ukazuje hodnotu) */\n"
-"QSlider::sub-page:horizontal {\n"
+"QSlider::sub-"
+                        "page:horizontal {\n"
 "    background: #3a3a39;\n"
 "    border-radius: 3px;\n"
 "}\n"
@@ -1577,62 +1478,9 @@ class Ui_MainWindow(object):
 "}\n"
 "")
         self.verticalLayout_25 = QVBoxLayout(self.widget_45)
-        self.verticalLayout_25.setSpacing(10)
+        self.verticalLayout_25.setSpacing(0)
         self.verticalLayout_25.setObjectName(u"verticalLayout_25")
-        self.verticalLayout_25.setContentsMargins(10, 10, 10, 10)
-        self.widget_47 = QWidget(self.widget_45)
-        self.widget_47.setObjectName(u"widget_47")
-        self.horizontalLayout_20 = QHBoxLayout(self.widget_47)
-        self.horizontalLayout_20.setSpacing(10)
-        self.horizontalLayout_20.setObjectName(u"horizontalLayout_20")
-        self.horizontalLayout_20.setContentsMargins(10, 10, 10, 10)
-        self.generator_button_menu = QPushButton(self.widget_47)
-        self.generator_button_menu.setObjectName(u"generator_button_menu")
-        self.generator_button_menu.setMinimumSize(QSize(35, 35))
-        font = QFont()
-        font.setWeight(QFont.ExtraBold)
-        font.setItalic(False)
-        self.generator_button_menu.setFont(font)
-        self.generator_button_menu.setStyleSheet(u"QPushButton{\n"
-"background-color:#494948;\n"
-"color:white;\n"
-"font-size: 16px;\n"
-"font-weight:800;\n"
-"border: 5px solid  #3a3a39;\n"
-"border-radius: 10px;\n"
-"\n"
-"}\n"
-"QPushButton:hover{\n"
-"font-weight:1600;\n"
-"background-color:#3a3a39;\n"
-"\n"
-"\n"
-"}\n"
-"\n"
-"QPushButton:pressed {\n"
-"font-weight:400;\n"
-"background-color:#2c2c2b;\n"
-"\n"
-"\n"
-"}")
-
-        self.horizontalLayout_20.addWidget(self.generator_button_menu, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignVCenter)
-
-        self.label_2 = QLabel(self.widget_47)
-        self.label_2.setObjectName(u"label_2")
-        self.label_2.setStyleSheet(u"QLabel{\n"
-"color:black	;\n"
-"	\n"
-"	font: 500 18pt \"Verdana\";\n"
-"}")
-
-        self.horizontalLayout_20.addWidget(self.label_2, 0, Qt.AlignmentFlag.AlignHCenter)
-
-        self.horizontalLayout_20.setStretch(0, 1)
-        self.horizontalLayout_20.setStretch(1, 10)
-
-        self.verticalLayout_25.addWidget(self.widget_47)
-
+        self.verticalLayout_25.setContentsMargins(-1, 0, 0, 0)
         self.widget_48 = QWidget(self.widget_45)
         self.widget_48.setObjectName(u"widget_48")
         self.widget_48.setStyleSheet(u"")
@@ -1828,20 +1676,20 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_25.addItem(self.verticalSpacer_24)
 
-        self.verticalLayout_25.setStretch(0, 1)
-        self.verticalLayout_25.setStretch(1, 10)
+        self.verticalLayout_25.setStretch(0, 10)
 
         self.gridLayout_17.addWidget(self.widget_45, 0, 0, 1, 1)
 
         self.widget_46 = QWidget(self.widget_44)
         self.widget_46.setObjectName(u"widget_46")
         self.widget_46.setStyleSheet(u"#widget_46{\n"
-"background-color: #05C1FF;\n"
-"border-radius:16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
+"\n"
 "\n"
 "}\n"
 "")
@@ -1892,12 +1740,13 @@ class Ui_MainWindow(object):
         self.widget_53 = QWidget(self.info)
         self.widget_53.setObjectName(u"widget_53")
         self.widget_53.setStyleSheet(u"#widget_53 > #widget_55{\n"
-" background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
+" \n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
 "}")
         self.gridLayout_20 = QGridLayout(self.widget_53)
         self.gridLayout_20.setObjectName(u"gridLayout_20")
@@ -1907,66 +1756,18 @@ class Ui_MainWindow(object):
         self.widget_54 = QWidget(self.widget_53)
         self.widget_54.setObjectName(u"widget_54")
         self.widget_54.setStyleSheet(u"#widget_54 > QWidget{\n"
-" background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
+"\n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
+"border-radius: 16px;\n"
 "}")
         self.verticalLayout_31 = QVBoxLayout(self.widget_54)
-        self.verticalLayout_31.setSpacing(20)
+        self.verticalLayout_31.setSpacing(0)
         self.verticalLayout_31.setObjectName(u"verticalLayout_31")
-        self.verticalLayout_31.setContentsMargins(10, 10, 10, 10)
-        self.widget_56 = QWidget(self.widget_54)
-        self.widget_56.setObjectName(u"widget_56")
-        self.horizontalLayout_21 = QHBoxLayout(self.widget_56)
-        self.horizontalLayout_21.setSpacing(10)
-        self.horizontalLayout_21.setObjectName(u"horizontalLayout_21")
-        self.horizontalLayout_21.setContentsMargins(10, 10, 10, 10)
-        self.info_button_menu = QPushButton(self.widget_56)
-        self.info_button_menu.setObjectName(u"info_button_menu")
-        self.info_button_menu.setMinimumSize(QSize(35, 35))
-        self.info_button_menu.setStyleSheet(u"QPushButton{\n"
-"background-color:#494948;\n"
-"color:white;\n"
-"font-size: 16px;\n"
-"font-weight:800;\n"
-"border: 5px solid  #3a3a39;\n"
-"border-radius: 10px;\n"
-"\n"
-"}\n"
-"QPushButton:hover{\n"
-"font-weight:1600;\n"
-"background-color:#3a3a39;\n"
-"\n"
-"\n"
-"}\n"
-"\n"
-"QPushButton:pressed {\n"
-"font-weight:400;\n"
-"background-color:#2c2c2b;\n"
-"\n"
-"\n"
-"}")
-
-        self.horizontalLayout_21.addWidget(self.info_button_menu)
-
-        self.label_6 = QLabel(self.widget_56)
-        self.label_6.setObjectName(u"label_6")
-        self.label_6.setStyleSheet(u"QLabel{\n"
-"color:black	;\n"
-"	\n"
-"	font: 500 18pt \"Verdana\";\n"
-"}")
-
-        self.horizontalLayout_21.addWidget(self.label_6, 0, Qt.AlignmentFlag.AlignHCenter)
-
-        self.horizontalLayout_21.setStretch(0, 1)
-        self.horizontalLayout_21.setStretch(1, 10)
-
-        self.verticalLayout_31.addWidget(self.widget_56)
-
+        self.verticalLayout_31.setContentsMargins(0, 0, 0, 0)
         self.widget_57 = QWidget(self.widget_54)
         self.widget_57.setObjectName(u"widget_57")
         self.verticalLayout_37 = QVBoxLayout(self.widget_57)
@@ -1996,8 +1797,7 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_31.addWidget(self.widget_57)
 
-        self.verticalLayout_31.setStretch(0, 1)
-        self.verticalLayout_31.setStretch(1, 10)
+        self.verticalLayout_31.setStretch(0, 10)
 
         self.gridLayout_20.addWidget(self.widget_54, 0, 0, 1, 1)
 
@@ -2012,7 +1812,7 @@ class Ui_MainWindow(object):
         self.scrollArea_3.setWidgetResizable(True)
         self.scrollAreaWidgetContents_2 = QWidget()
         self.scrollAreaWidgetContents_2.setObjectName(u"scrollAreaWidgetContents_2")
-        self.scrollAreaWidgetContents_2.setGeometry(QRect(0, 0, 476, 565))
+        self.scrollAreaWidgetContents_2.setGeometry(QRect(0, 0, 491, 565))
         self.scrollArea_3.setWidget(self.scrollAreaWidgetContents_2)
 
         self.gridLayout_21.addWidget(self.scrollArea_3, 0, 0, 1, 1)
@@ -2029,69 +1829,19 @@ class Ui_MainWindow(object):
         self.Nastaveni = QWidget()
         self.Nastaveni.setObjectName(u"Nastaveni")
         self.Nastaveni.setStyleSheet(u"#Nastaveni > QWidget{\n"
-"\n"
-"    background-color: #05C1FF;\n"
-"    border-radius: 16px;\n"
-"border-right: 2px solid #343432;\n"
-"border-bottom: 2px solid #343432;\n"
-"border-top: 2px solid #71716F;\n"
-"border-left: 2px solid #71716F;\n"
+"background-color: #ABDFF5;\n"
+"border-right: 4px solid #B3EDFF;\n"
+"border-bottom: 4px solid #B3EDFF;\n"
+"border-top: 4px solid #81C3DC;\n"
+"border-left: 4px solid #81C3DC;\n"
 "border-radius: 16px;\n"
+"\n"
 "\n"
 "}")
         self.gridLayout_2 = QGridLayout(self.Nastaveni)
         self.gridLayout_2.setSpacing(40)
         self.gridLayout_2.setObjectName(u"gridLayout_2")
         self.gridLayout_2.setContentsMargins(30, 15, 30, 15)
-        self.widget_63 = QWidget(self.Nastaveni)
-        self.widget_63.setObjectName(u"widget_63")
-        self.horizontalLayout = QHBoxLayout(self.widget_63)
-        self.horizontalLayout.setSpacing(40)
-        self.horizontalLayout.setObjectName(u"horizontalLayout")
-        self.horizontalLayout.setContentsMargins(10, 10, 10, 10)
-        self.nastaveni_button_menu = QPushButton(self.widget_63)
-        self.nastaveni_button_menu.setObjectName(u"nastaveni_button_menu")
-        self.nastaveni_button_menu.setMinimumSize(QSize(35, 35))
-        self.nastaveni_button_menu.setStyleSheet(u"QPushButton{\n"
-"background-color:#494948;\n"
-"color:white;\n"
-"font-size: 16px;\n"
-"font-weight:800;\n"
-"border: 5px solid  #3a3a39;\n"
-"border-radius: 10px;\n"
-"\n"
-"}\n"
-"QPushButton:hover{\n"
-"font-weight:1600;\n"
-"background-color:#3a3a39;\n"
-"\n"
-"\n"
-"}\n"
-"\n"
-"QPushButton:pressed {\n"
-"font-weight:400;\n"
-"background-color:#2c2c2b;\n"
-"\n"
-"\n"
-"}")
-
-        self.horizontalLayout.addWidget(self.nastaveni_button_menu)
-
-        self.label_7 = QLabel(self.widget_63)
-        self.label_7.setObjectName(u"label_7")
-        self.label_7.setStyleSheet(u"QLabel{\n"
-"color:black	;\n"
-"	\n"
-"	font: 500 18pt \"Verdana\";\n"
-"}")
-
-        self.horizontalLayout.addWidget(self.label_7, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignVCenter)
-
-        self.horizontalLayout.setStretch(0, 1)
-        self.horizontalLayout.setStretch(1, 10)
-
-        self.gridLayout_2.addWidget(self.widget_63, 0, 0, 1, 1)
-
         self.widget_64 = QWidget(self.Nastaveni)
         self.widget_64.setObjectName(u"widget_64")
         self.gridLayout_23 = QGridLayout(self.widget_64)
@@ -2102,10 +1852,9 @@ class Ui_MainWindow(object):
         self.gridLayout_23.addWidget(self.label_23, 0, 0, 1, 1)
 
 
-        self.gridLayout_2.addWidget(self.widget_64, 1, 0, 1, 1)
+        self.gridLayout_2.addWidget(self.widget_64, 0, 0, 1, 1)
 
         self.gridLayout_2.setRowStretch(0, 1)
-        self.gridLayout_2.setRowStretch(1, 6)
         self.stackedWidget.addWidget(self.Nastaveni)
         self.zalozeni = QWidget()
         self.zalozeni.setObjectName(u"zalozeni")
@@ -2253,7 +2002,7 @@ class Ui_MainWindow(object):
 
         self.retranslateUi(MainWindow)
 
-        self.stackedWidget.setCurrentIndex(7)
+        self.stackedWidget.setCurrentIndex(2)
 
 
         QMetaObject.connectSlotsByName(MainWindow)
@@ -2303,14 +2052,10 @@ class Ui_MainWindow(object):
         self.rozbor_label_spec_hodnota.setText("")
         self.rozbor_label_slovnikova.setText(QCoreApplication.translate("MainWindow", u"Slovn\u00edkov\u00e1 slova", None))
         self.rozbor_label_slovnikova_hodnota.setText("")
-        self.rozbor_button_menu.setText(QCoreApplication.translate("MainWindow", u"<", None))
-        self.label_5.setText(QCoreApplication.translate("MainWindow", u"Rozbor hesel", None))
         self.rozbor_button_rozebrat.setText(QCoreApplication.translate("MainWindow", u"Rozebrat", None))
         self.label_13.setText(QCoreApplication.translate("MainWindow", u"Historie kontrolov\u00e1n\u00ed hesel", None))
         self.rozbor_button_historie_zobrazit.setText(QCoreApplication.translate("MainWindow", u"Zobrazit", None))
         self.rozbor_button_historie_delete.setText(QCoreApplication.translate("MainWindow", u"Smazat", None))
-        self.penezenka_button_menu.setText(QCoreApplication.translate("MainWindow", u"<", None))
-        self.label_11.setText(QCoreApplication.translate("MainWindow", u"Pene\u017eenka", None))
         self.label_16.setText(QCoreApplication.translate("MainWindow", u"P\u0159ihla\u0161ovac\u00ed jm\u00e9no/ e-mail:", None))
         self.label_15.setText(QCoreApplication.translate("MainWindow", u"Heslo:", None))
         self.label_18.setText(QCoreApplication.translate("MainWindow", u"Platforma:", None))
@@ -2322,8 +2067,6 @@ class Ui_MainWindow(object):
         self.label_31.setText(QCoreApplication.translate("MainWindow", u"Heslo", None))
         self.label_32.setText(QCoreApplication.translate("MainWindow", u"Pozn\u00e1mka", None))
         self.label_33.setText("")
-        self.generator_button_menu.setText(QCoreApplication.translate("MainWindow", u"\u02c2", None))
-        self.label_2.setText(QCoreApplication.translate("MainWindow", u"Gener\u00e1tor", None))
         self.generator_radioButton_fraze.setText(QCoreApplication.translate("MainWindow", u"Generovat heslovou fr\u00e1zi", None))
         self.generator_radioButton_heslo.setText(QCoreApplication.translate("MainWindow", u"Generovat heslo", None))
         self.label_20.setText(QCoreApplication.translate("MainWindow", u"Nastaven\u00ed gener\u00e1toru", None))
@@ -2339,14 +2082,10 @@ class Ui_MainWindow(object):
         self.generator_button_generovat.setText(QCoreApplication.translate("MainWindow", u"Generovat", None))
         self.generator_label_vysledek.setText(QCoreApplication.translate("MainWindow", u"vygenerovan\u00e9 heslo:", None))
         self.generator_button_kopirovat.setText(QCoreApplication.translate("MainWindow", u"kop\u00edrovat", None))
-        self.info_button_menu.setText(QCoreApplication.translate("MainWindow", u"<", None))
-        self.label_6.setText(QCoreApplication.translate("MainWindow", u"Vzd\u011bl\u00e1n\u00ed", None))
         self.pushButton_3.setText(QCoreApplication.translate("MainWindow", u"Funkce hesl\u00e1toru", None))
         self.pushButton_4.setText(QCoreApplication.translate("MainWindow", u"O hesl\u00e1toru", None))
         self.pushButton_5.setText(QCoreApplication.translate("MainWindow", u"jak na siln\u00e9 heslo", None))
         self.pushButton_6.setText(QCoreApplication.translate("MainWindow", u"heslov\u00e1 fr\u00e1ze", None))
-        self.nastaveni_button_menu.setText(QCoreApplication.translate("MainWindow", u"<", None))
-        self.label_7.setText(QCoreApplication.translate("MainWindow", u"Nastaven\u00ed", None))
         self.label_23.setText(QCoreApplication.translate("MainWindow", u"Zat\u00edm nen\u00ed co nastavovat", None))
         self.label_24.setText(QCoreApplication.translate("MainWindow", u"P\u0159ihla\u0161ovac\u00ed jm\u00e9no/e-mail", None))
         self.label_26.setText(QCoreApplication.translate("MainWindow", u"Heslo", None))
