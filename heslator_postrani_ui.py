@@ -197,7 +197,7 @@ class Ui_MainWindow(object):
 "\n"
 "}\n"
 "#Postrani_menu > QWidget{\n"
-"background-color: #A7F1A7;\n"
+"background-color: #70A2B3;\n"
 "\n"
 "\n"
 "}")
@@ -207,7 +207,7 @@ class Ui_MainWindow(object):
         self.widget_14 = QWidget(self.Postrani_menu)
         self.widget_14.setObjectName(u"widget_14")
         self.widget_14.setStyleSheet(u"#widget_14{\n"
-"border-right: 4px solid #CAF7CA;\n"
+"border-right: 4px solid #568798;\n"
 "/*border-bottom: 4px solid#CAF7CA;*/\n"
 "/*border-top: 4px solid #5CD6FF;*/\n"
 "/*border-left: 4px solid #5CD6FF;*/\n"
@@ -1312,7 +1312,7 @@ class Ui_MainWindow(object):
         self.scrollArea.setWidgetResizable(True)
         self.scroll_area_vypis_hesel = QWidget()
         self.scroll_area_vypis_hesel.setObjectName(u"scroll_area_vypis_hesel")
-        self.scroll_area_vypis_hesel.setGeometry(QRect(0, 0, 426, 10000))
+        self.scroll_area_vypis_hesel.setGeometry(QRect(0, 0, 88, 10000))
         sizePolicy3.setHeightForWidth(self.scroll_area_vypis_hesel.sizePolicy().hasHeightForWidth())
         self.scroll_area_vypis_hesel.setSizePolicy(sizePolicy3)
         self.scroll_area_vypis_hesel.setMinimumSize(QSize(0, 10000))
@@ -1362,11 +1362,11 @@ class Ui_MainWindow(object):
         self.widget_45.setMinimumSize(QSize(300, 500))
         self.widget_45.setStyleSheet(u"#widget_45> QWidget {\n"
 "\n"
-"background-color: #ABDFF5;\n"
-"border-right: 4px solid #B3EDFF;\n"
-"border-bottom: 4px solid #B3EDFF;\n"
-"border-top: 4px solid #81C3DC;\n"
-"border-left: 4px solid #81C3DC;\n"
+"background-color: #A0DDD1;\n"
+"border-right: 4px solid #E2FFF9;\n"
+"border-bottom: 4px solid #E2FFF9;\n"
+"border-top: 4px solid #6FB3A4;\n"
+"border-left: 4px solid #6FB3A4;\n"
 "border-radius: 16px;\n"
 "\n"
 "\n"
@@ -1683,7 +1683,7 @@ class Ui_MainWindow(object):
         self.widget_46 = QWidget(self.widget_44)
         self.widget_46.setObjectName(u"widget_46")
         self.widget_46.setStyleSheet(u"#widget_46{\n"
-"background-color: #ABDFF5;\n"
+"background-color: #A0DDD1;\n"
 "border-right: 4px solid #B3EDFF;\n"
 "border-bottom: 4px solid #B3EDFF;\n"
 "border-top: 4px solid #81C3DC;\n"
@@ -1812,7 +1812,7 @@ class Ui_MainWindow(object):
         self.scrollArea_3.setWidgetResizable(True)
         self.scrollAreaWidgetContents_2 = QWidget()
         self.scrollAreaWidgetContents_2.setObjectName(u"scrollAreaWidgetContents_2")
-        self.scrollAreaWidgetContents_2.setGeometry(QRect(0, 0, 491, 565))
+        self.scrollAreaWidgetContents_2.setGeometry(QRect(0, 0, 96, 26))
         self.scrollArea_3.setWidget(self.scrollAreaWidgetContents_2)
 
         self.gridLayout_21.addWidget(self.scrollArea_3, 0, 0, 1, 1)
@@ -2002,7 +2002,7 @@ class Ui_MainWindow(object):
 
         self.retranslateUi(MainWindow)
 
-        self.stackedWidget.setCurrentIndex(2)
+        self.stackedWidget.setCurrentIndex(4)
 
 
         QMetaObject.connectSlotsByName(MainWindow)

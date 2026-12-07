@@ -202,7 +202,7 @@ background-color: #494948;
 
 }
 #Postrani_menu &gt; QWidget{
-background-color: #A7F1A7;
+background-color: #70A2B3;
 
 
 }</string>
@@ -221,7 +221,7 @@ background-color: #A7F1A7;
         <widget class="QWidget" name="widget_14" native="true">
          <property name="styleSheet">
           <string notr="true">#widget_14{
-border-right: 4px solid #CAF7CA;
+border-right: 4px solid #568798;
 /*border-bottom: 4px solid#CAF7CA;*/
 /*border-top: 4px solid #5CD6FF;*/
 /*border-left: 4px solid #5CD6FF;*/
@@ -528,7 +528,7 @@ background-color: #494948;
 }</string>
       </property>
       <property name="currentIndex">
-       <number>2</number>
+       <number>4</number>
       </property>
       <widget class="QWidget" name="log_in">
        <layout class="QGridLayout" name="gridLayout">
@@ -2219,7 +2219,7 @@ color:black	;
                   <rect>
                    <x>0</x>
                    <y>0</y>
-                   <width>426</width>
+                   <width>88</width>
                    <height>10000</height>
                   </rect>
                  </property>
@@ -2333,11 +2333,11 @@ background-color: #494948;
              <property name="styleSheet">
               <string notr="true">#widget_45&gt; QWidget {
 
-background-color: #ABDFF5;
-border-right: 4px solid #B3EDFF;
-border-bottom: 4px solid #B3EDFF;
-border-top: 4px solid #81C3DC;
-border-left: 4px solid #81C3DC;
+background-color: #A0DDD1;
+border-right: 4px solid #E2FFF9;
+border-bottom: 4px solid #E2FFF9;
+border-top: 4px solid #6FB3A4;
+border-left: 4px solid #6FB3A4;
 border-radius: 16px;
 
 
@@ -2865,7 +2865,7 @@ background-color:#2c2c2b;
             <widget class="QWidget" name="widget_46" native="true">
              <property name="styleSheet">
               <string notr="true">#widget_46{
-background-color: #ABDFF5;
+background-color: #A0DDD1;
 border-right: 4px solid #B3EDFF;
 border-bottom: 4px solid #B3EDFF;
 border-top: 4px solid #81C3DC;
@@ -3088,8 +3088,8 @@ border-radius: 16px;
                   <rect>
                    <x>0</x>
                    <y>0</y>
-                   <width>491</width>
-                   <height>565</height>
+                   <width>96</width>
+                   <height>26</height>
                   </rect>
                  </property>
                 </widget>
