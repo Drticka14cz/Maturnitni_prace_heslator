@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Vrstva_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #4a4948;
+      }
+
+      .cls-2 {
+        fill: #343432;
+        stroke: #72726f;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" width="960" height="640"/>
+  <rect class="cls-2" x="799.41" y="42.14" width="40.54" height="20.54"/>
+  <rect class="cls-2" x="654.81" y="136.93" width="40.54" height="20.54"/>
+  <rect class="cls-2" x="781.16" y="238.29" width="40.54" height="20.54"/>
+  <rect class="cls-2" x="814.23" y="143.73" width="54.39" height="27.55" transform="translate(998.93 -683.92) rotate(90)"/>
+  <rect class="cls-2" x="432.32" y="294.16" width="40.54" height="20.54"/>
+  <rect class="cls-2" x="447.14" y="395.76" width="54.39" height="27.55" transform="translate(883.87 -64.8) rotate(90)"/>
+  <rect class="cls-2" x="773.26" y="459.03" width="40.54" height="20.54" transform="translate(1262.83 -324.23) rotate(90)"/>
+  <rect class="cls-2" x="661.23" y="477.28" width="54.39" height="27.55" transform="translate(1376.85 982.11) rotate(180)"/>
+  <polygon class="cls-2" points="787.77 356.74 743.39 357.02 765.34 318.44 787.77 356.74"/>
+  <polygon class="cls-2" points="555.63 159.46 449.86 160.12 502.17 68.2 555.63 159.46"/>
+  <rect class="cls-2" x="749.41" y="522.07" width="135.64" height="68.71"/>
+  <rect class="cls-2" x="184.02" y="78.38" width="113.34" height="57.42" transform="translate(347.77 -133.6) rotate(90)"/>
+  <polygon class="cls-2" points="309.42 312.06 286.71 273.92 331.1 273.32 309.42 312.06"/>
+  <rect class="cls-2" x="629.39" y="231.73" width="40.54" height="20.54" transform="translate(1299.31 484) rotate(180)"/>
+  <rect class="cls-2" x="584.49" y="83.93" width="54.39" height="27.55" transform="translate(513.98 709.4) rotate(-90)"/>
+  <polygon class="cls-2" points="765.12 118.83 787.83 156.97 743.44 157.57 765.12 118.83"/>
+  <rect class="cls-2" x="855" y="344.16" width="40.54" height="20.54"/>
+  <rect class="cls-2" x="869.83" y="445.76" width="54.39" height="27.55" transform="translate(1356.56 -437.49) rotate(90)"/>
+  <polygon class="cls-2" points="737.52 437.06 714.8 398.92 759.19 398.32 737.52 437.06"/>
+  <rect class="cls-2" x="612.69" y="325.62" width="40.54" height="20.54"/>
+  <rect class="cls-2" x="527.52" y="251.33" width="54.39" height="27.55" transform="translate(819.82 -289.61) rotate(90)"/>
+  <rect class="cls-2" x="568.29" y="451.76" width="40.54" height="20.54"/>
+  <rect class="cls-2" x="583.12" y="553.36" width="54.39" height="27.55" transform="translate(1177.45 -43.18) rotate(90)"/>
+  <rect class="cls-2" x="268.75" y="370.28" width="135.64" height="68.71"/>
+  <polygon class="cls-2" points="392.82 601.35 287.06 602.02 339.36 510.09 392.82 601.35"/>
+  <rect class="cls-2" x="147.21" y="523.29" width="54.39" height="27.55" transform="translate(711.47 362.66) rotate(90)"/>
+  <rect class="cls-2" x="466.3" y="547.75" width="40.54" height="20.54" transform="translate(973.14 1116.03) rotate(180)"/>
+  <rect class="cls-2" x="348.73" y="173.42" width="40.54" height="20.54" transform="translate(738 367.38) rotate(180)"/>
+  <rect class="cls-2" x="164.95" y="373.42" width="40.54" height="20.54" transform="translate(370.43 767.38) rotate(180)"/>
+  <rect class="cls-2" x="223.05" y="220.72" width="40.54" height="20.54" transform="translate(486.65 461.97) rotate(180)"/>
+</svg>

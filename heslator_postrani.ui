@@ -27,7 +27,10 @@
   </property>
   <property name="styleSheet">
    <string notr="true">#MainWidget{
-background-color:red;
+baground-color:#494948;
+background-image:url(:/disegn/disegn/bg1.svg);
+background-repeat: repeat;
+    background-position: top left;
 }
 /* TEXT NORMAL*/
 QLabel{
@@ -72,7 +75,7 @@ QCheckBox::indicator:hover {
    border: none;    
 }
 QCheckBox::indicator:checked {
-    image: url(:/disegn/check_3.png);
+    image: url(:/disegn/disegn/check_3.png);
     border: 2px solid #3a3a39;
 }
 QCheckBox::indicator:checked:hover {
@@ -97,7 +100,7 @@ border-color:none
 }
 
 QRadioButton:indicator:checked{
-	image: url(:/disegn/radio_2.png);
+	image: url(:/disegn/disegn/radio_2.png);
 }
 
 /* LINE EDIT	*/
@@ -530,7 +533,7 @@ background-color: transparent;
 }</string>
       </property>
       <property name="currentIndex">
-       <number>3</number>
+       <number>4</number>
       </property>
       <widget class="QWidget" name="log_in">
        <layout class="QGridLayout" name="gridLayout">
@@ -2369,7 +2372,7 @@ QCheckBox::indicator:hover {
    border: none;    
 }
 QCheckBox::indicator:checked {
-    image: url(:/icons/check_3.png);
+    image:url(:/disegn/disegn/check_3.png);
     border: 2px solid #3a3a39;
 }
 QCheckBox::indicator:checked:hover {
@@ -2394,7 +2397,7 @@ border-color:none
 }
 
 QRadioButton:indicator:checked{
-	image: url(:/icons/radio_2.png);
+	image: url(:/disegn/disegn/radio_2.png);
 }
 
 /* LINE EDIT	*/

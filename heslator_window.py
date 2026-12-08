@@ -2,8 +2,8 @@ from PySide6.QtWidgets import *
 from PySide6.QtCore import *
 from PySide6.QtGui import *
 from PySide6.QtUiTools import QUiLoader  # Nástroj pro načtení .ui
-
-import zdroje_rc
+from PySide6 import QtSvg
+import zdroje_rc2
 import os
 from heslator_logic import *
 

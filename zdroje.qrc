@@ -1,5 +1,6 @@
 <RCC>
   <qresource prefix="/disegn">
+    <file>disegn/bg1.svg</file>
     <file>disegn/gray_bg1.jpg</file>
     <file>disegn/check_3.png</file>
     <file>disegn/radio_2.png</file>
