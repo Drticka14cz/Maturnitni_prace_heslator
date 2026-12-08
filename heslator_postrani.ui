@@ -26,7 +26,9 @@
    <string>Heslátor</string>
   </property>
   <property name="styleSheet">
-   <string notr="true">
+   <string notr="true">#MainWidget{
+background-color:red;
+}
 /* TEXT NORMAL*/
 QLabel{
 font-size:11pt;
@@ -70,7 +72,7 @@ QCheckBox::indicator:hover {
    border: none;    
 }
 QCheckBox::indicator:checked {
-    image: url(:/icons/check_3.png);
+    image: url(:/disegn/check_3.png);
     border: 2px solid #3a3a39;
 }
 QCheckBox::indicator:checked:hover {
@@ -95,7 +97,7 @@ border-color:none
 }
 
 QRadioButton:indicator:checked{
-	image: url(:/icons/radio_2.png);
+	image: url(:/disegn/radio_2.png);
 }
 
 /* LINE EDIT	*/
@@ -173,7 +175,7 @@ QProgressBar::chunk:vertical {
     height: 5px;
 }</string>
   </property>
-  <widget class="QWidget" name="centralwidget">
+  <widget class="QWidget" name="MainWidget">
    <property name="styleSheet">
     <string notr="true"/>
    </property>
@@ -198,7 +200,7 @@ QProgressBar::chunk:vertical {
       <property name="styleSheet">
        <string notr="true">
 #Postrani_menu{
-background-color: #494948;
+background-color: transparent;
 
 }
 #Postrani_menu &gt; QWidget{
@@ -519,16 +521,16 @@ border-radius: 8px;
       <property name="styleSheet">
        <string notr="true">
 #stackedWidget{
-background-color: #494948;
+background-color: transparent;
 
 }
 #stackedWidget &gt; QWidget{
-background-color: #494948;
+background-color: transparent;
 
 }</string>
       </property>
       <property name="currentIndex">
-       <number>4</number>
+       <number>3</number>
       </property>
       <widget class="QWidget" name="log_in">
        <layout class="QGridLayout" name="gridLayout">
@@ -1017,34 +1019,34 @@ background-color:#2c2c2b;
       <widget class="QWidget" name="rozbor">
        <layout class="QVBoxLayout" name="verticalLayout_19">
         <property name="spacing">
-         <number>0</number>
+         <number>40</number>
         </property>
         <property name="leftMargin">
-         <number>0</number>
+         <number>40</number>
         </property>
         <property name="topMargin">
-         <number>0</number>
+         <number>20</number>
         </property>
         <property name="rightMargin">
-         <number>0</number>
+         <number>40</number>
         </property>
         <property name="bottomMargin">
-         <number>0</number>
+         <number>20</number>
         </property>
         <item>
          <widget class="QWidget" name="widget_15" native="true">
           <layout class="QGridLayout" name="gridLayout_12" columnstretch="3,4">
            <property name="leftMargin">
-            <number>30</number>
+            <number>0</number>
            </property>
            <property name="topMargin">
-            <number>15</number>
+            <number>0</number>
            </property>
            <property name="rightMargin">
-            <number>30</number>
+            <number>0</number>
            </property>
            <property name="bottomMargin">
-            <number>15</number>
+            <number>0</number>
            </property>
            <property name="horizontalSpacing">
             <number>40</number>
@@ -1056,7 +1058,7 @@ background-color:#2c2c2b;
             <widget class="QScrollArea" name="scrollArea_2">
              <property name="styleSheet">
               <string notr="true">QScrollArea{
-background-color:#494948;
+background-color: transparent;
 
 }</string>
              </property>
@@ -1068,7 +1070,7 @@ background-color:#494948;
                <rect>
                 <x>0</x>
                 <y>0</y>
-                <width>377</width>
+                <width>365</width>
                 <height>830</height>
                </rect>
               </property>
@@ -1739,8 +1741,8 @@ background-color:#2c2c2b;
                         <rect>
                          <x>0</x>
                          <y>0</y>
-                         <width>238</width>
-                         <height>252</height>
+                         <width>230</width>
+                         <height>247</height>
                         </rect>
                        </property>
                        <property name="styleSheet">
@@ -1769,19 +1771,19 @@ color:red;
       <widget class="QWidget" name="penezenka">
        <layout class="QVBoxLayout" name="verticalLayout_26">
         <property name="spacing">
-         <number>0</number>
+         <number>40</number>
         </property>
         <property name="leftMargin">
-         <number>0</number>
+         <number>40</number>
         </property>
         <property name="topMargin">
-         <number>0</number>
+         <number>20</number>
         </property>
         <property name="rightMargin">
-         <number>0</number>
+         <number>40</number>
         </property>
         <property name="bottomMargin">
-         <number>0</number>
+         <number>20</number>
         </property>
         <item>
          <widget class="QWidget" name="background" native="true">
@@ -2219,7 +2221,7 @@ color:black	;
                   <rect>
                    <x>0</x>
                    <y>0</y>
-                   <width>88</width>
+                   <width>368</width>
                    <height>10000</height>
                   </rect>
                  </property>
@@ -2300,7 +2302,7 @@ color:black	;
          <widget class="QWidget" name="widget_44" native="true">
           <property name="styleSheet">
            <string notr="true">#widget_44{
-background-color: #494948;
+background-color: transparent;
 }</string>
           </property>
           <layout class="QGridLayout" name="gridLayout_17" rowstretch="0" columnstretch="1,3" rowminimumheight="0" columnminimumwidth="1,0">
@@ -2334,8 +2336,8 @@ background-color: #494948;
               <string notr="true">#widget_45&gt; QWidget {
 
 background-color: #A0DDD1;
-border-right: 4px solid #E2FFF9;
-border-bottom: 4px solid #E2FFF9;
+border-right: 4px solid #6FB3A4;
+border-bottom: 4px solid #6FB3A4;
 border-top: 4px solid #6FB3A4;
 border-left: 4px solid #6FB3A4;
 border-radius: 16px;
@@ -3088,8 +3090,8 @@ border-radius: 16px;
                   <rect>
                    <x>0</x>
                    <y>0</y>
-                   <width>96</width>
-                   <height>26</height>
+                   <width>491</width>
+                   <height>565</height>
                   </rect>
                  </property>
                 </widget>
