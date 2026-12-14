@@ -1095,7 +1095,7 @@ class Ui_MainWindow(object):
         self.gridLayout_15.setObjectName(u"gridLayout_15")
         self.gridLayout_15.setHorizontalSpacing(40)
         self.gridLayout_15.setVerticalSpacing(20)
-        self.gridLayout_15.setContentsMargins(30, 15, 30, 15)
+        self.gridLayout_15.setContentsMargins(20, 15, 20, 15)
         self.widget_26 = QWidget(self.background)
         self.widget_26.setObjectName(u"widget_26")
         self.widget_26.setStyleSheet(u"#widget_26 >QWidget{\n"
@@ -1232,6 +1232,25 @@ class Ui_MainWindow(object):
 
         self.verticalLayout_23.addWidget(self.widget_42)
 
+        self.penezenka_uprava_widget = QWidget(self.widget_37)
+        self.penezenka_uprava_widget.setObjectName(u"penezenka_uprava_widget")
+        self.horizontalLayout = QHBoxLayout(self.penezenka_uprava_widget)
+        self.horizontalLayout.setSpacing(0)
+        self.horizontalLayout.setObjectName(u"horizontalLayout")
+        self.horizontalLayout.setContentsMargins(0, 0, 0, 0)
+        self.penezenka_konec_uprav = QPushButton(self.penezenka_uprava_widget)
+        self.penezenka_konec_uprav.setObjectName(u"penezenka_konec_uprav")
+
+        self.horizontalLayout.addWidget(self.penezenka_konec_uprav)
+
+        self.penezenka_smazat = QPushButton(self.penezenka_uprava_widget)
+        self.penezenka_smazat.setObjectName(u"penezenka_smazat")
+
+        self.horizontalLayout.addWidget(self.penezenka_smazat)
+
+
+        self.verticalLayout_23.addWidget(self.penezenka_uprava_widget)
+
         self.widget_43 = QWidget(self.widget_37)
         self.widget_43.setObjectName(u"widget_43")
         self.verticalLayout_28 = QVBoxLayout(self.widget_43)
@@ -1317,7 +1336,7 @@ class Ui_MainWindow(object):
         self.scrollArea.setWidgetResizable(True)
         self.scroll_area_vypis_hesel = QWidget()
         self.scroll_area_vypis_hesel.setObjectName(u"scroll_area_vypis_hesel")
-        self.scroll_area_vypis_hesel.setGeometry(QRect(0, 0, 368, 10000))
+        self.scroll_area_vypis_hesel.setGeometry(QRect(0, 0, 388, 10000))
         sizePolicy3.setHeightForWidth(self.scroll_area_vypis_hesel.sizePolicy().hasHeightForWidth())
         self.scroll_area_vypis_hesel.setSizePolicy(sizePolicy3)
         self.scroll_area_vypis_hesel.setMinimumSize(QSize(0, 10000))
@@ -1340,7 +1359,7 @@ class Ui_MainWindow(object):
 
         self.gridLayout_15.addWidget(self.widget_36, 0, 1, 1, 1)
 
-        self.gridLayout_15.setColumnStretch(0, 2)
+        self.gridLayout_15.setColumnStretch(0, 1)
         self.gridLayout_15.setColumnStretch(1, 4)
 
         self.verticalLayout_26.addWidget(self.background)
@@ -2007,7 +2026,7 @@ class Ui_MainWindow(object):
 
         self.retranslateUi(MainWindow)
 
-        self.stackedWidget.setCurrentIndex(4)
+        self.stackedWidget.setCurrentIndex(3)
 
 
         QMetaObject.connectSlotsByName(MainWindow)
@@ -2066,6 +2085,8 @@ class Ui_MainWindow(object):
         self.label_18.setText(QCoreApplication.translate("MainWindow", u"Platforma:", None))
         self.label_19.setText(QCoreApplication.translate("MainWindow", u"Pozn\u00e1mka:", None))
         self.penezenka_poznamka_poznamka.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Nepovinn\u00e9", None))
+        self.penezenka_konec_uprav.setText(QCoreApplication.translate("MainWindow", u"Konec \u00faprav", None))
+        self.penezenka_smazat.setText(QCoreApplication.translate("MainWindow", u"Smazat", None))
         self.penezenka_button_ulozit.setText(QCoreApplication.translate("MainWindow", u"Ulo\u017eit", None))
         self.label_28.setText(QCoreApplication.translate("MainWindow", u"Platforma", None))
         self.label_30.setText(QCoreApplication.translate("MainWindow", u"Jm\u00e9no", None))

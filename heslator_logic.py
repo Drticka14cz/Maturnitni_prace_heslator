@@ -604,7 +604,23 @@ class Generátor_Hesla:
         self.slovnikova_slova = slovnikova_slova
         self.vlastni_slovo = vlastni_slovnikove
         self.heslo = ""
+        self.obsah_mala = False
+        self.obsah_velka = False
+        self.obsah_cisla = False
+        self.obsah_specialni_znaky = False
+        self.obsah_slovnikoveho_slova = False
+        self.obsah_vlastni = False
+
         self.generovat()
+
+    def reset(self):
+        self.heslo = ""
+        self.obsah_mala = False
+        self.obsah_velka = False
+        self.obsah_cisla = False
+        self.obsah_specialni_znaky = False
+        self.obsah_slovnikoveho_slova = False
+        self.obsah_vlastni = False
 
     def generovat(self):
         heslo = ""
@@ -629,18 +645,22 @@ class Generátor_Hesla:
                 m = list(string.ascii_lowercase)
                 d = len(string.ascii_lowercase)
                 heslo = heslo + m[random.randint(0, d - 1)]
+                self.obsah_mala = True
             if znak == "velka":
                 v = list(string.ascii_uppercase)
                 d = len(string.ascii_uppercase)
                 heslo = heslo + v[random.randint(0, d - 1)]
+                self.obsah_velka = True
             if znak == "cisla":
                 c = list(string.digits)
                 d = len(string.digits)
                 heslo = heslo + c[random.randint(0, d - 1)]
+                self.obsah_cisla = True
             if znak == "specialni":
                 s = list(string.punctuation)
                 d = len(string.punctuation)
                 heslo = heslo + s[random.randint(0, d - 1)]
+                self.obsah_specialni_znaky = True
             if znak == "slovnikova":
                 self.jazyk = "cz"
                 if self.jazyk == "cz":
@@ -649,42 +669,76 @@ class Generátor_Hesla:
                 else:
                     with open(generator_slovnik_en, "r", encoding="utf-8") as f:
                         slovnik = f.read().splitlines()
-                print(f"Loadnul jsem slovník {slovnik}")
+                # print(f"Loadnul jsem slovník {slovnik}")
                 velikost_slovniku = len(slovnik)
                 print(f"velikost slovníku je: {velikost_slovniku}")
-                
+
                 cislo_slova = random.randint(0, velikost_slovniku - 1)
-                    
+
                 print(slovnik[cislo_slova])
                 heslo = heslo + slovnik[cislo_slova]
-                    
-                   
+                self.obsah_slovnikoveho_slova = True
+
             if znak == "vlastni":
                 heslo = heslo + self.vlastni_slovo
+                self.obsah_vlastni = True
         print(f"Máme po forcyklu kde heslo je: {heslo}")
         self.heslo = heslo
+        for i in moznosti:
+            for n in [
+                ["mala", self.obsah_mala],
+                ["velka", self.obsah_velka],
+                ["cisla", self.obsah_cisla],
+                ["specialni", self.obsah_specialni_znaky],
+                ["slovnikova", self.obsah_slovnikoveho_slova],
+                ["vlastni", self.obsah_vlastni],
+            ]:
+                if i == n[0]:
+                    if n[1] == False:
+                        print("Neobsahuje vše - generuji znova")
+                        self.reset()
+                        self.generovat()
+
+            # if i == "mala":
+            #     if self.obsah_mala == False:
+            #         self.reset_generovano()
+            #         self.generovat()
+            # if i == "velka":
+            #     if self.obsah_velka == False:
+            #         self.reset_generovano()
+            #         self.generovat()
+
+            # if i == "cisla":
+            #     if self.obsah_cisla == False:
+            #         self.reset_generovano()
+            #         self.generovat()
 
 
 class Ulozeni:
-    def __init__(self, jmeno, heslo, platforma, poznámka, přihlášeno, reset):
+    def __init__(self, jmeno, heslo, platforma, poznámka, přihlášeno, reset, cas):
         self.jmeno = jmeno
         self.heslo = heslo
         self.platforma = platforma
         self.poznamka = poznámka
         self.reset = reset
-
+        self.cas = cas
         self.prihlaseno = (
             přihlášeno  # funkce díky které máme key atd pro volání loadu a savu
         )
 
         if self.reset:
             self.reset_penezenky()
+
+        if not self.cas:
+            print(f"MĚNÍM ČASSSSSS protože čas je {self.cas}")
+
+            print(f"Teď je čassss: {self.cas}")
+
         self.nacteni()
         self.pridani()
 
     def nacteni(self):
         print("loaduju")
-        self.cas = datetime.now().strftime("%d.%m.%Y %H:%M:%S")
 
         self.data, self.uspech, self.klic, self.salt = load_data(
             user_dir_path=self.prihlaseno.user_dir_path,
@@ -693,17 +747,41 @@ class Ulozeni:
         )
 
     def pridani(self):
-        print("přidávám data:")
-        self.data["ulozena_hesla"].append(
-            {
-                "jmeno": self.jmeno,
-                "heslo": self.heslo,
-                "platforma": self.platforma,
-                "poznamka": self.poznamka,
-                "cas": self.cas,
-            }
-        )
-        print(self.data)
+        print(f"SELF TECKA CAS JE::::::::{self.cas}")
+        if self.cas:
+            print("upravuji")
+            id = -1
+            for i in self.data["ulozena_hesla"]:
+                id += 1
+                print(i["cas"])
+                print(self.cas)
+                if i["cas"] == self.cas:
+
+                    print(f"Upravuji dict s id {id}")
+                    self.data["ulozena_hesla"][id].update(
+                        {
+                            "jmeno": self.jmeno,
+                            "heslo": self.heslo,
+                            "platforma": self.platforma,
+                            "poznamka": self.poznamka,
+                            "cas": self.cas,
+                        }
+                    )
+                else:
+                    print("nesedi")
+        else:
+            print("přidávám data:")
+            self.cas = datetime.now().strftime("%d.%m.%Y %H:%M:%S")
+            self.data["ulozena_hesla"].append(
+                {
+                    "jmeno": self.jmeno,
+                    "heslo": self.heslo,
+                    "platforma": self.platforma,
+                    "poznamka": self.poznamka,
+                    "cas": self.cas,
+                }
+            )
+        # print(self.data)
         save_data(
             user_dir_path=self.prihlaseno.user_dir_path,
             data=self.data,

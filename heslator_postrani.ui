@@ -533,7 +533,7 @@ background-color: transparent;
 }</string>
       </property>
       <property name="currentIndex">
-       <number>4</number>
+       <number>3</number>
       </property>
       <widget class="QWidget" name="log_in">
        <layout class="QGridLayout" name="gridLayout">
@@ -1796,15 +1796,15 @@ color:red;
             <verstretch>0</verstretch>
            </sizepolicy>
           </property>
-          <layout class="QGridLayout" name="gridLayout_15" columnstretch="2,4">
+          <layout class="QGridLayout" name="gridLayout_15" columnstretch="1,4">
            <property name="leftMargin">
-            <number>30</number>
+            <number>20</number>
            </property>
            <property name="topMargin">
             <number>15</number>
            </property>
            <property name="rightMargin">
-            <number>30</number>
+            <number>20</number>
            </property>
            <property name="bottomMargin">
             <number>15</number>
@@ -2094,6 +2094,41 @@ border-radius: 16px;
                   </widget>
                  </item>
                  <item>
+                  <widget class="QWidget" name="penezenka_uprava_widget" native="true">
+                   <layout class="QHBoxLayout" name="horizontalLayout">
+                    <property name="spacing">
+                     <number>0</number>
+                    </property>
+                    <property name="leftMargin">
+                     <number>0</number>
+                    </property>
+                    <property name="topMargin">
+                     <number>0</number>
+                    </property>
+                    <property name="rightMargin">
+                     <number>0</number>
+                    </property>
+                    <property name="bottomMargin">
+                     <number>0</number>
+                    </property>
+                    <item>
+                     <widget class="QPushButton" name="penezenka_konec_uprav">
+                      <property name="text">
+                       <string>Konec úprav</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QPushButton" name="penezenka_smazat">
+                      <property name="text">
+                       <string>Smazat</string>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item>
                   <widget class="QWidget" name="widget_43" native="true">
                    <layout class="QVBoxLayout" name="verticalLayout_28">
                     <item>
@@ -2224,7 +2259,7 @@ color:black	;
                   <rect>
                    <x>0</x>
                    <y>0</y>
-                   <width>368</width>
+                   <width>388</width>
                    <height>10000</height>
                   </rect>
                  </property>

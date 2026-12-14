@@ -66,6 +66,10 @@ class Heslator(QMainWindow):
         self.ui.penezenka_button_ulozit.clicked.connect(self.penezenka)
         self.penezenka_widget_laout = QVBoxLayout(self.ui.penezenka_widget)
 
+        self.ui.penezenka_smazat.clicked.connect(self.smazat_radek_penezenka)
+        self.ui.penezenka_konec_uprav.clicked.connect(self.konec_uprav)
+        self.radek_id = ""
+        self.ui.penezenka_uprava_widget.hide()
         # ------4 GENERÁTOR ------
         self.fraze = True
         self.ui.generator_radioButton_heslo.toggled.connect(
@@ -74,10 +78,12 @@ class Heslator(QMainWindow):
         self.ui.generator_radioButton_fraze.toggled.connect(
             self.generator_nabidka_fraze
         )
+        self.ui.generator_pocet_znaminek.setRange(6, 60)
         # připojení zpětného tlačítka do menu
         # self.ui.generator_widget_fraze.hide()
         self.ui.generator_widget_heslo.hide()
         self.ui.generator_button_generovat.clicked.connect(self.generovat)
+
         # ------5 INFO------
         # ------6 NASTAVENÍ------
 
@@ -464,7 +470,10 @@ width:5px;
         poznamka = self.ui.penezenka_poznamka_poznamka.text().strip()
         platforma = self.ui.penezenka_platforma_input.text().strip()
         print("posílám uložit... Prayge")
-        Ulozeni(jmeno, heslo, platforma, poznamka, self.Přihlášeno, False)
+        print(f"Posílám nebo neposílám id? idk ale tady je {self.radek_id}")
+        Ulozeni(
+            jmeno, heslo, platforma, poznamka, self.Přihlášeno, False, self.radek_id
+        )
         self.zobrazit_penezenku()
 
     def zobrazit_penezenku(self):
@@ -535,11 +544,11 @@ width:5px;
                 ], w=ulozeny_radek: self.kopirovat_radek(heslo)
             )
 
-            smazat = QPushButton("Smazat")
+            smazat = QPushButton("Upravit")
             smazat.clicked.connect(
                 lambda checked=False, cas_zaznamu=i[
                     "cas"
-                ], w=ulozeny_radek: self.smazat_radek_penezenka(w, cas_zaznamu)
+                ], w=ulozeny_radek: self.upravit_radek_penezenka(w, cas_zaznamu)
             )
             layout.addWidget(zobrazena_platforma)
             layout.addWidget(zobrazene_jmeno)
@@ -555,7 +564,36 @@ width:5px;
             QSpacerItem(20, 0, QSizePolicy.Minimum, QSizePolicy.Expanding)
         )
 
-    def smazat_radek_penezenka(self, w, cas_zaznamu):
+    def upravit_radek_penezenka(self, w, cas_zaznamu):
+        print("upravuji řádek")
+        # 1. Načteme aktuální data
+        data, uspech, klic, salt = load_data(
+            self.Přihlášeno.user_dir_path,
+            key=self.Přihlášeno.key,
+            salt=self.Přihlášeno.salt,
+        )
+
+        if data and "ulozena_hesla" in data:
+            # 2. Smažeme prvek podle unikátního času (zabrání IndexError)
+
+            for i in data["ulozena_hesla"]:
+                if i["cas"] == cas_zaznamu:
+                    ulozeny_radek = i
+                    print(f"Máme widget kde je toto: {ulozeny_radek}")
+                    # sem vložit hodnoty do lineeditu a zobrazit widget s smazat a upravit
+                    self.ui.penezenka_jmeno_input.setText(ulozeny_radek["jmeno"])
+                    self.ui.penezenka_heslo_input.setText(ulozeny_radek["heslo"])
+                    self.ui.penezenka_platforma_input.setText(
+                        ulozeny_radek["platforma"]
+                    )
+                    self.ui.penezenka_poznamka_poznamka.setText(
+                        ulozeny_radek["poznamka"]
+                    )
+                    self.ui.penezenka_uprava_widget.show()
+                    self.radek_id = ulozeny_radek["cas"]
+                    self.penezenka_uprava = True
+
+    def smazat_radek_penezenka(self):
         print("pokouším se mazat řádek")
         # 1. Načteme aktuální data
         data, uspech, klic, salt = load_data(
@@ -569,7 +607,7 @@ width:5px;
             data["ulozena_hesla"] = [
                 zaznam
                 for zaznam in data["ulozena_hesla"]
-                if zaznam["cas"] != cas_zaznamu
+                if zaznam["cas"] != self.radek_id
             ]
 
             # 3. Uložíme změny
@@ -581,6 +619,16 @@ width:5px;
                 heslo=None,
             )
             self.zobrazit_penezenku()
+            self.konec_uprav()
+
+    def konec_uprav(self):
+        self.radek_id = ""
+        self.ui.penezenka_uprava_widget.hide()
+        self.ui.penezenka_jmeno_input.setText("")
+        self.ui.penezenka_heslo_input.setText("")
+        self.ui.penezenka_platforma_input.setText("")
+        self.ui.penezenka_poznamka_poznamka.setText("")
+        self.penezenka_uprava = False
 
         # ------4 GENERÁTOR ------
 
@@ -597,6 +645,7 @@ width:5px;
     def generovat(self):
         if self.fraze:
             pocet_slov = self.ui.generator_pocet_slov.value()
+            print(f"Pocet slov do generatoru je {pocet_slov}")
             specialni_uprava = self.ui.generator_check_spec.isChecked()
             self.worker_generator = Worker_Generator(
                 "fraze", pocet_slov, specialni_uprava
