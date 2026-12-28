@@ -1934,7 +1934,7 @@ class Ui_MainWindow(object):
 
         self.retranslateUi(MainWindow)
 
-        self.stackedWidget.setCurrentIndex(2)
+        self.stackedWidget.setCurrentIndex(0)
 
 
         QMetaObject.connectSlotsByName(MainWindow)
@@ -1951,7 +1951,7 @@ class Ui_MainWindow(object):
 #endif // QT_CONFIG(whatsthis)
         self.toolButton.setText(QCoreApplication.translate("MainWindow", u"...", None))
         self.menu_button_nastaveni.setText(QCoreApplication.translate("MainWindow", u"Nastaven\u00ed", None))
-        self.label_9.setText(QCoreApplication.translate("MainWindow", u"P\u0159ihla\u0161ovac\u00ed jm\u00e9no/e-mail mrdka", None))
+        self.label_9.setText(QCoreApplication.translate("MainWindow", u"P\u0159ihla\u0161ovac\u00ed jm\u00e9no/e-mail ", None))
         self.label_3.setText(QCoreApplication.translate("MainWindow", u"Heslo", None))
         self.login_label_poznamka.setText("")
         self.login_button_prihlasit.setText(QCoreApplication.translate("MainWindow", u"P\u0159ihl\u00e1sit se", None))

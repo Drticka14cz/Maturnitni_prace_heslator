@@ -545,7 +545,7 @@ background-color: transparent;
 }</string>
       </property>
       <property name="currentIndex">
-       <number>2</number>
+       <number>0</number>
       </property>
       <widget class="QWidget" name="log_in">
        <layout class="QGridLayout" name="gridLayout">
@@ -635,7 +635,7 @@ border-radius: 16px;
                  <item>
                   <widget class="QLabel" name="label_9">
                    <property name="text">
-                    <string>Přihlašovací jméno/e-mail mrdka</string>
+                    <string>Přihlašovací jméno/e-mail </string>
                    </property>
                   </widget>
                  </item>
