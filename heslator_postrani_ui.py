@@ -3,7 +3,7 @@
 ################################################################################
 ## Form generated from reading UI file 'heslator_postrani.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.11.1
+## Created by: Qt User Interface Compiler version 6.12.1
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -33,16 +33,21 @@ class Ui_MainWindow(object):
         sizePolicy.setHeightForWidth(MainWindow.sizePolicy().hasHeightForWidth())
         MainWindow.setSizePolicy(sizePolicy)
         MainWindow.setMinimumSize(QSize(960, 640))
-        MainWindow.setStyleSheet(u"#MainWidget{\n"
-"baground-color:#494948;\n"
+        MainWindow.setStyleSheet(u"/*QScrollArea > QWidget > QWidget {\n"
+"    background-color: white;\n"
+"}*/\n"
+"#MainWidget{\n"
+"background-color:#494948;\n"
 "background-image:url(:/disegn/disegn/bg1.svg);\n"
-"background-repeat: repeat;\n"
+"\n"
 "    background-position: top left;\n"
+"color:red;\n"
 "}\n"
 "/* TEXT NORMAL*/\n"
 "QLabel{\n"
-"font-size:11pt;\n"
+"font-size:14pt;\n"
 "padding:1px;\n"
+"color:black;\n"
 "\n"
 "}\n"
 "\n"
@@ -50,7 +55,7 @@ class Ui_MainWindow(object):
 "QPushButton{\n"
 "background-color:#494948;\n"
 "color:white;\n"
-"font-size: 16px;\n"
+"font-size: 16pt;\n"
 "}\n"
 "QPushButton:hover{\n"
 "font-weight:800;\n"
@@ -65,7 +70,9 @@ class Ui_MainWindow(object):
 "/* CHECCK BOX CSS*/\n"
 "QCheckBox {\n"
 "    padding: 5px;\n"
-" font-size: 11pt;\n"
+" font-size: 14pt;\n"
+"color: black;\n"
+"\n"
 "\n"
 "}\n"
 "QCheckBox::indicator {\n"
@@ -74,15 +81,15 @@ class Ui_MainWindow(object):
 "    height: 15px;\n"
 "    border: 2px solid #3a3a39;\n"
 "    border-radius: 4px;\n"
-"    transition: width 400ms ease-in-out, height 400ms ease-in-out, border 400ms ease-in-out;\n"
+"  \n"
 "}\n"
 "QCheckBox::indicator:hover {\n"
 "    width: 19px;         \n"
 "    height: 19px;\n"
-"   border: none;    \n"
+"   border"
+                        ": none;    \n"
 "}\n"
-""
-                        "QCheckBox::indicator:checked {\n"
+"QCheckBox::indicator:checked {\n"
 "    image: url(:/disegn/disegn/check_3.png);\n"
 "    border: 2px solid #3a3a39;\n"
 "}\n"
@@ -93,7 +100,7 @@ class Ui_MainWindow(object):
 "QRadioButton{\n"
 "spacing:5px;\n"
 "color:black;\n"
-"font-size: 11pt;\n"
+"font-size: 14pt;\n"
 "}\n"
 "QRadioButton::indicator{\n"
 "width: 15px;\n"
@@ -101,7 +108,7 @@ class Ui_MainWindow(object):
 "border: 2px solid #3a3a39;\n"
 "border-radius: 9px;\n"
 "background-color: #F0F7F4;\n"
-"transition: background-color 400ms ease-in-out, border 400ms ease-in-out;\n"
+"\n"
 "}\n"
 "QRadioButton:indicator:hover{\n"
 "border-color:none\n"
@@ -118,17 +125,18 @@ class Ui_MainWindow(object):
 "border-radius: 3px;\n"
 "padding:2px 4px;;\n"
 "selection-background-color: #3a3a39;\n"
-"transition: 400ms ease-in-out;\n"
+"font-size:14pt;\n"
+"color:black;\n"
 "}\n"
 "/* hover a nakliknut\u00ed */\n"
 "QLineEdit:focus, QLineEdit:hover{\n"
 "border:none;\n"
 "}\n"
 "\n"
-"/* SLIDER"
-                        " */\n"
+"/* SLIDER */\n"
 "QSlider::groove:horizontal {\n"
-"    height: 4px;\n"
+"    heig"
+                        "ht: 4px;\n"
 "    background: #3a3a39;\n"
 "    border-radius: 3px;\n"
 "\n"
@@ -159,17 +167,19 @@ class Ui_MainWindow(object):
 "/* 5. Hover efekt pro \u00fachyt */\n"
 "QSlider::handle:horizontal:hover {\n"
 "    background: #3a3a39;\n"
-"    bor"
-                        "der: 3px solid #F0F7F4;\n"
+"    border: 3px solid #F0F7F4;\n"
 "border-radius:6px;\n"
-"}\n"
+""
+                        "}\n"
 "\n"
 "/* PROGRESS BAR*/\n"
 "QProgressBar:horizontal{\n"
 "border: 2px solid  black;\n"
 "border-radius:8px;\n"
 "height:5px;\n"
-"text-align: center\n"
+"text-align: center;\n"
+"font-size: 14pt;\n"
+"background-color:#72726F;\n"
 "}\n"
 "QProgressBar::chunk:horizontal{\n"
 "background-color:black;/* M\u011bn\u00ed barvu progress baru*/\n"
@@ -186,7 +196,9 @@ class Ui_MainWindow(object):
 "QProgressBar::chunk:vertical {\n"
 "    background-color: black; /* M\u011bn\u00ed barvu progress baru */\n"
 "    height: 5px;\n"
-"}")
+"}\n"
+"\n"
+"")
         self.MainWidget = QWidget(MainWindow)
         self.MainWidget.setObjectName(u"MainWidget")
         self.MainWidget.setStyleSheet(u"")
@@ -688,7 +700,6 @@ class Ui_MainWindow(object):
         self.scrollArea_2.setWidgetResizable(True)
         self.scrollAreaWidgetContents_4 = QWidget()
         self.scrollAreaWidgetContents_4.setObjectName(u"scrollAreaWidgetContents_4")
-        self.scrollAreaWidgetContents_4.setGeometry(QRect(0, 0, 365, 830))
         self.scrollAreaWidgetContents_4.setStyleSheet(u"#scrollAreaWidgetContents_4 >QWidget{\n"
 "background-color: #ABDFF5;\n"
 "border-right: 4px solid #B3EDFF;\n"
@@ -1007,6 +1018,12 @@ class Ui_MainWindow(object):
 "QPushButton:pressed {\n"
 "font-weight:400;\n"
 "background-color:#2c2c2b;\n"
+"}\n"
+"QScrollArea{\n"
+"border: 5px solid transparent;\n"
+"}\n"
+"#scrollAreaWidgetContents{\n"
+"background-color:#ABDFF5;\n"
 "}")
         self.gridLayout_13 = QGridLayout(self.widget_20)
         self.gridLayout_13.setSpacing(10)
@@ -1049,7 +1066,6 @@ class Ui_MainWindow(object):
         self.rozbor_historie_scrollArea.setWidgetResizable(True)
         self.scrollAreaWidgetContents = QWidget()
         self.scrollAreaWidgetContents.setObjectName(u"scrollAreaWidgetContents")
-        self.scrollAreaWidgetContents.setGeometry(QRect(0, 0, 230, 247))
         self.scrollAreaWidgetContents.setStyleSheet(u"scrollAreaWidgetContents >QWidget{\n"
 "background-color:black;\n"
 "color:red;\n"
@@ -1276,10 +1292,8 @@ class Ui_MainWindow(object):
 
         self.widget_36 = QWidget(self.background)
         self.widget_36.setObjectName(u"widget_36")
-        self.widget_36.setStyleSheet(u"QWidget{\n"
-"background-color: #ABDFF5;\n"
-"\n"
-"\n"
+        self.widget_36.setStyleSheet(u"#scroll_area_vypis_hesel{\n"
+"    background-color: #ABDFF5;\n"
 "}\n"
 "#widget_36{\n"
 "background-color: #ABDFF5;\n"
@@ -1336,7 +1350,6 @@ class Ui_MainWindow(object):
         self.scrollArea.setWidgetResizable(True)
         self.scroll_area_vypis_hesel = QWidget()
         self.scroll_area_vypis_hesel.setObjectName(u"scroll_area_vypis_hesel")
-        self.scroll_area_vypis_hesel.setGeometry(QRect(0, 0, 388, 10000))
         sizePolicy3.setHeightForWidth(self.scroll_area_vypis_hesel.sizePolicy().hasHeightForWidth())
         self.scroll_area_vypis_hesel.setSizePolicy(sizePolicy3)
         self.scroll_area_vypis_hesel.setMinimumSize(QSize(0, 10000))
@@ -1394,111 +1407,6 @@ class Ui_MainWindow(object):
 "border-radius: 16px;\n"
 "\n"
 "\n"
-"}\n"
-"QLabel{\n"
-"font-size:11pt;\n"
-"padding:1px;\n"
-"\n"
-"}\n"
-"/* CHECCK BOX CSS*/\n"
-"QCheckBox {\n"
-"    padding: 5px;\n"
-" font-size: 11pt;\n"
-"\n"
-"}\n"
-"QCheckBox::indicator {\n"
-"    background-color: #F0F7F4;\n"
-"    width: 15px;\n"
-"    height: 15px;\n"
-"    border: 2px solid #3a3a39;\n"
-"    border-radius: 4px;\n"
-"  \n"
-"}\n"
-"QCheckBox::indicator:hover {\n"
-"    width: 19px;         \n"
-"    height: 19px;\n"
-"   border: none;    \n"
-"}\n"
-"QCheckBox::indicator:checked {\n"
-"    image:url(:/disegn/disegn/check_3.png);\n"
-"    border: 2px solid #3a3a39;\n"
-"}\n"
-"QCheckBox::indicator:checked:hover {\n"
-"    border: none;\n"
-"}\n"
-"/*RADIO BUTTON CSS */\n"
-"QRadioButton{\n"
-"spacing:5px;\n"
-"color:black;\n"
-"font-size: 11pt;\n"
-"}\n"
-"QRadioButton::indicator{\n"
-""
-                        "width: 15px;\n"
-"height:15px;\n"
-"border: 2px solid #3a3a39;\n"
-"border-radius: 9px;\n"
-"background-color: #F0F7F4;\n"
-"\n"
-"}\n"
-"QRadioButton:indicator:hover{\n"
-"border-color:none\n"
-"}\n"
-"\n"
-"QRadioButton:indicator:checked{\n"
-"	image: url(:/disegn/disegn/radio_2.png);\n"
-"}\n"
-"\n"
-"/* LINE EDIT	*/\n"
-"QLineEdit{\n"
-"background-color:#F0F7F4;\n"
-"border: 1px solid #3a3a39;\n"
-"border-radius: 3px;\n"
-"padding:2px 4px;;\n"
-"selection-background-color: #3a3a39;\n"
-"transition: 400ms ease-in-out;\n"
-"}\n"
-"/* hover a nakliknut\u00ed */\n"
-"QLineEdit:focus, QLineEdit:hover{\n"
-"border:none;\n"
-"}\n"
-"\n"
-"/* SLIDER */\n"
-"QSlider::groove:horizontal {\n"
-"    height: 4px;\n"
-"    background: #3a3a39;\n"
-"    border-radius: 3px;\n"
-"\n"
-"}\n"
-"\n"
-"/* 2. Nevypln\u011bn\u00e1 \u010d\u00e1st (vpravo od \u00fachytu) */\n"
-"QSlider::add-page:horizontal {\n"
-"    background: #F0F7F4 ;\n"
-"    border-radius: 2px;\n"
-"}\n"
-"\n"
-"/* 3. Vypln\u011bn\u00e1 \u010d\u00e1st (vlevo od \u00fachytu - ukazuje hodnotu) */\n"
-"Q"
-                        "Slider::sub-page:horizontal {\n"
-"    background: #3a3a39;\n"
-"    border-radius: 3px;\n"
-"}\n"
-"\n"
-"/* 4. \u00dachyt / Kole\u010dko, za kter\u00e9 se tah\u00e1 */\n"
-"QSlider::handle:horizontal {\n"
-"    background: #F0F7F4;\n"
-"    border: 3px solid #3a3a39 ;\n"
-"    width: 6px;\n"
-"    height: 6px;\n"
-"         margin: -4px 0;           /* Vyrovn\u00e1n\u00ed: posune \u00fachyt na st\u0159ed li\u0161ty */\n"
-"    border-radius:6px;              /* Ud\u011bl\u00e1 z \u00fachytu kruh */\n"
-"}\n"
-"\n"
-"/* 5. Hover efekt pro \u00fachyt */\n"
-"QSlider::handle:horizontal:hover {\n"
-"    background: #3a3a39;\n"
-"    border: 3px solid #F0F7F4;\n"
-"border-radius:6px;\n"
 "}\n"
 "")
         self.verticalLayout_25 = QVBoxLayout(self.widget_45)
@@ -1598,6 +1506,7 @@ class Ui_MainWindow(object):
 
         self.generator_check_spec = QCheckBox(self.generator_widget_heslo)
         self.generator_check_spec.setObjectName(u"generator_check_spec")
+        self.generator_check_spec.setStyleSheet(u"")
 
         self.verticalLayout_30.addWidget(self.generator_check_spec)
 
@@ -1836,7 +1745,6 @@ class Ui_MainWindow(object):
         self.scrollArea_3.setWidgetResizable(True)
         self.scrollAreaWidgetContents_2 = QWidget()
         self.scrollAreaWidgetContents_2.setObjectName(u"scrollAreaWidgetContents_2")
-        self.scrollAreaWidgetContents_2.setGeometry(QRect(0, 0, 491, 565))
         self.scrollArea_3.setWidget(self.scrollAreaWidgetContents_2)
 
         self.gridLayout_21.addWidget(self.scrollArea_3, 0, 0, 1, 1)
@@ -2026,7 +1934,7 @@ class Ui_MainWindow(object):
 
         self.retranslateUi(MainWindow)
 
-        self.stackedWidget.setCurrentIndex(3)
+        self.stackedWidget.setCurrentIndex(2)
 
 
         QMetaObject.connectSlotsByName(MainWindow)
@@ -2043,7 +1951,7 @@ class Ui_MainWindow(object):
 #endif // QT_CONFIG(whatsthis)
         self.toolButton.setText(QCoreApplication.translate("MainWindow", u"...", None))
         self.menu_button_nastaveni.setText(QCoreApplication.translate("MainWindow", u"Nastaven\u00ed", None))
-        self.label_9.setText(QCoreApplication.translate("MainWindow", u"P\u0159ihla\u0161ovac\u00ed jm\u00e9no/e-mail", None))
+        self.label_9.setText(QCoreApplication.translate("MainWindow", u"P\u0159ihla\u0161ovac\u00ed jm\u00e9no/e-mail mrdka", None))
         self.label_3.setText(QCoreApplication.translate("MainWindow", u"Heslo", None))
         self.login_label_poznamka.setText("")
         self.login_button_prihlasit.setText(QCoreApplication.translate("MainWindow", u"P\u0159ihl\u00e1sit se", None))
@@ -2062,7 +1970,7 @@ class Ui_MainWindow(object):
         self.label_14.setText(QCoreApplication.translate("MainWindow", u"Celkov\u00e1 s\u00edla hesla", None))
         self.rozbor_progressBar_sila.setFormat(QCoreApplication.translate("MainWindow", u"%p bit\u016f", None))
         self.rozbor_label_score.setText(QCoreApplication.translate("MainWindow", u"Score", None))
-        self.label_17.setText(QCoreApplication.translate("MainWindow", u"Odhadovan\u00fd \u010das pot\u0159ebn\u00fd k prolomen\u00ed hesla", None))
+        self.label_17.setText(QCoreApplication.translate("MainWindow", u"Odhadovan\u00fd \u010das k prolomen\u00ed ", None))
         self.rozbor_label_cas.setText(QCoreApplication.translate("MainWindow", u"\u010cas:", None))
         self.rozbor_label_delka.setText(QCoreApplication.translate("MainWindow", u"D\u00e9lka", None))
         self.rozbor_progressBar_delka.setFormat(QCoreApplication.translate("MainWindow", u"%p znak\u016f", None))

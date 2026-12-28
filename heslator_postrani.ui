@@ -26,16 +26,21 @@
    <string>Heslátor</string>
   </property>
   <property name="styleSheet">
-   <string notr="true">#MainWidget{
-baground-color:#494948;
+   <string notr="true">/*QScrollArea &gt; QWidget &gt; QWidget {
+    background-color: white;
+}*/
+#MainWidget{
+background-color:#494948;
 background-image:url(:/disegn/disegn/bg1.svg);
-background-repeat: repeat;
+
     background-position: top left;
+color:red;
 }
 /* TEXT NORMAL*/
 QLabel{
-font-size:11pt;
+font-size:14pt;
 padding:1px;
+color:black;
 
 }
 
@@ -43,7 +48,7 @@ padding:1px;
 QPushButton{
 background-color:#494948;
 color:white;
-font-size: 16px;
+font-size: 16pt;
 }
 QPushButton:hover{
 font-weight:800;
@@ -58,7 +63,9 @@ background-color:#2c2c2b;
 /* CHECCK BOX CSS*/
 QCheckBox {
     padding: 5px;
- font-size: 11pt;
+ font-size: 14pt;
+color: black;
+
 
 }
 QCheckBox::indicator {
@@ -67,7 +74,7 @@ QCheckBox::indicator {
     height: 15px;
     border: 2px solid #3a3a39;
     border-radius: 4px;
-    transition: width 400ms ease-in-out, height 400ms ease-in-out, border 400ms ease-in-out;
+  
 }
 QCheckBox::indicator:hover {
     width: 19px;         
@@ -85,7 +92,7 @@ QCheckBox::indicator:checked:hover {
 QRadioButton{
 spacing:5px;
 color:black;
-font-size: 11pt;
+font-size: 14pt;
 }
 QRadioButton::indicator{
 width: 15px;
@@ -93,7 +100,7 @@ height:15px;
 border: 2px solid #3a3a39;
 border-radius: 9px;
 background-color: #F0F7F4;
-transition: background-color 400ms ease-in-out, border 400ms ease-in-out;
+
 }
 QRadioButton:indicator:hover{
 border-color:none
@@ -110,7 +117,8 @@ border: 1px solid #3a3a39;
 border-radius: 3px;
 padding:2px 4px;;
 selection-background-color: #3a3a39;
-transition: 400ms ease-in-out;
+font-size:14pt;
+color:black;
 }
 /* hover a nakliknutí */
 QLineEdit:focus, QLineEdit:hover{
@@ -159,7 +167,9 @@ QProgressBar:horizontal{
 border: 2px solid  black;
 border-radius:8px;
 height:5px;
-text-align: center
+text-align: center;
+font-size: 14pt;
+background-color:#72726F;
 }
 QProgressBar::chunk:horizontal{
 background-color:black;/* Mění barvu progress baru*/
@@ -176,7 +186,9 @@ QProgressBar:vertical {
 QProgressBar::chunk:vertical {
     background-color: black; /* Mění barvu progress baru */
     height: 5px;
-}</string>
+}
+
+</string>
   </property>
   <widget class="QWidget" name="MainWidget">
    <property name="styleSheet">
@@ -533,7 +545,7 @@ background-color: transparent;
 }</string>
       </property>
       <property name="currentIndex">
-       <number>3</number>
+       <number>2</number>
       </property>
       <widget class="QWidget" name="log_in">
        <layout class="QGridLayout" name="gridLayout">
@@ -623,7 +635,7 @@ border-radius: 16px;
                  <item>
                   <widget class="QLabel" name="label_9">
                    <property name="text">
-                    <string>Přihlašovací jméno/e-mail</string>
+                    <string>Přihlašovací jméno/e-mail mrdka</string>
                    </property>
                   </widget>
                  </item>
@@ -1069,14 +1081,6 @@ background-color: transparent;
               <bool>true</bool>
              </property>
              <widget class="QWidget" name="scrollAreaWidgetContents_4">
-              <property name="geometry">
-               <rect>
-                <x>0</x>
-                <y>0</y>
-                <width>365</width>
-                <height>830</height>
-               </rect>
-              </property>
               <property name="styleSheet">
                <string notr="true">#scrollAreaWidgetContents_4 &gt;QWidget{
 background-color: #ABDFF5;
@@ -1235,7 +1239,7 @@ background-color:#494948;
                      <item alignment="Qt::AlignmentFlag::AlignHCenter">
                       <widget class="QLabel" name="label_17">
                        <property name="text">
-                        <string>Odhadovaný čas potřebný k prolomení hesla</string>
+                        <string>Odhadovaný čas k prolomení </string>
                        </property>
                       </widget>
                      </item>
@@ -1650,6 +1654,12 @@ background-color:#3a3a39;
 QPushButton:pressed {
 font-weight:400;
 background-color:#2c2c2b;
+}
+QScrollArea{
+border: 5px solid transparent;
+}
+#scrollAreaWidgetContents{
+background-color:#ABDFF5;
 }</string>
                 </property>
                 <layout class="QGridLayout" name="gridLayout_13" rowstretch="1,2,10">
@@ -1740,14 +1750,6 @@ background-color:#2c2c2b;
                        <bool>true</bool>
                       </property>
                       <widget class="QWidget" name="scrollAreaWidgetContents">
-                       <property name="geometry">
-                        <rect>
-                         <x>0</x>
-                         <y>0</y>
-                         <width>230</width>
-                         <height>247</height>
-                        </rect>
-                       </property>
                        <property name="styleSheet">
                         <string notr="true">scrollAreaWidgetContents &gt;QWidget{
 background-color:black;
@@ -2163,10 +2165,8 @@ border-radius: 16px;
            <item row="0" column="1">
             <widget class="QWidget" name="widget_36" native="true">
              <property name="styleSheet">
-              <string notr="true">QWidget{
-background-color: #ABDFF5;
-
-
+              <string notr="true">#scroll_area_vypis_hesel{
+    background-color: #ABDFF5;
 }
 #widget_36{
 background-color: #ABDFF5;
@@ -2255,14 +2255,6 @@ color:black	;
                  <bool>true</bool>
                 </property>
                 <widget class="QWidget" name="scroll_area_vypis_hesel">
-                 <property name="geometry">
-                  <rect>
-                   <x>0</x>
-                   <y>0</y>
-                   <width>388</width>
-                   <height>10000</height>
-                  </rect>
-                 </property>
                  <property name="sizePolicy">
                   <sizepolicy hsizetype="Preferred" vsizetype="Expanding">
                    <horstretch>0</horstretch>
@@ -2381,109 +2373,6 @@ border-left: 4px solid #6FB3A4;
 border-radius: 16px;
 
 
-}
-QLabel{
-font-size:11pt;
-padding:1px;
-
-}
-/* CHECCK BOX CSS*/
-QCheckBox {
-    padding: 5px;
- font-size: 11pt;
-
-}
-QCheckBox::indicator {
-    background-color: #F0F7F4;
-    width: 15px;
-    height: 15px;
-    border: 2px solid #3a3a39;
-    border-radius: 4px;
-  
-}
-QCheckBox::indicator:hover {
-    width: 19px;         
-    height: 19px;
-   border: none;    
-}
-QCheckBox::indicator:checked {
-    image:url(:/disegn/disegn/check_3.png);
-    border: 2px solid #3a3a39;
-}
-QCheckBox::indicator:checked:hover {
-    border: none;
-}
-/*RADIO BUTTON CSS */
-QRadioButton{
-spacing:5px;
-color:black;
-font-size: 11pt;
-}
-QRadioButton::indicator{
-width: 15px;
-height:15px;
-border: 2px solid #3a3a39;
-border-radius: 9px;
-background-color: #F0F7F4;
-
-}
-QRadioButton:indicator:hover{
-border-color:none
-}
-
-QRadioButton:indicator:checked{
-	image: url(:/disegn/disegn/radio_2.png);
-}
-
-/* LINE EDIT	*/
-QLineEdit{
-background-color:#F0F7F4;
-border: 1px solid #3a3a39;
-border-radius: 3px;
-padding:2px 4px;;
-selection-background-color: #3a3a39;
-transition: 400ms ease-in-out;
-}
-/* hover a nakliknutí */
-QLineEdit:focus, QLineEdit:hover{
-border:none;
-}
-
-/* SLIDER */
-QSlider::groove:horizontal {
-    height: 4px;
-    background: #3a3a39;
-    border-radius: 3px;
-
-}
-
-/* 2. Nevyplněná část (vpravo od úchytu) */
-QSlider::add-page:horizontal {
-    background: #F0F7F4 ;
-    border-radius: 2px;
-}
-
-/* 3. Vyplněná část (vlevo od úchytu - ukazuje hodnotu) */
-QSlider::sub-page:horizontal {
-    background: #3a3a39;
-    border-radius: 3px;
-}
-
-/* 4. Úchyt / Kolečko, za které se tahá */
-QSlider::handle:horizontal {
-    background: #F0F7F4;
-    border: 3px solid #3a3a39 ;
-    width: 6px;
-    height: 6px;
-         margin: -4px 0;           /* Vyrovnání: posune úchyt na střed lišty */
-    border-radius:6px;              /* Udělá z úchytu kruh */
-}
-
-/* 5. Hover efekt pro úchyt */
-QSlider::handle:horizontal:hover {
-    background: #3a3a39;
-    border: 3px solid #F0F7F4;
-border-radius:6px;
 }
 </string>
              </property>
@@ -2698,6 +2587,10 @@ font-size:14pt;
                     </item>
                     <item>
                      <widget class="QCheckBox" name="generator_check_spec">
+                      <property name="styleSheet">
+                       <string notr="true">
+</string>
+                      </property>
                       <property name="text">
                        <string>Speciální znaky</string>
                       </property>
@@ -3123,16 +3016,7 @@ border-radius: 16px;
                 <property name="widgetResizable">
                  <bool>true</bool>
                 </property>
-                <widget class="QWidget" name="scrollAreaWidgetContents_2">
-                 <property name="geometry">
-                  <rect>
-                   <x>0</x>
-                   <y>0</y>
-                   <width>491</width>
-                   <height>565</height>
-                  </rect>
-                 </property>
-                </widget>
+                <widget class="QWidget" name="scrollAreaWidgetContents_2"/>
                </widget>
               </item>
              </layout>

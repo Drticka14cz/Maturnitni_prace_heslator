@@ -506,13 +506,13 @@ width:5px;
             margin-bottom: 5px;
             }
             QLabel{
-            font-size:12px;
+            font-size:16px;
             color:#ffffff;
             border: 0px solid black
             }
             QPushButton{
             background-color: #494948;
-            font-size:10px;
+            font-size:16px;
             color:#ffffff;
             border: 0px solid black
             }
