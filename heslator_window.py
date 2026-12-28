@@ -493,7 +493,7 @@ width:5px;
             index += 1
             print(f"i = {i}")
 
-            ulozeny_radek = QFrame()  # něco se zde nezobrazuje, idk co
+            ulozeny_radek = QFrame()  # něco se zde nezobrazuje, idk co.
             ulozeny_radek.setMinimumHeight(48)
             layout = QHBoxLayout(ulozeny_radek)
 
