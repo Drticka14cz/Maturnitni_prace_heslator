@@ -248,11 +248,12 @@ class Heslator(QMainWindow):
 
     def rozbor_zobrazit_historii(self):
         if self.zobrazit_historii == False:
-            self.ui.scrollAreaWidgetContents.setVisible(False)
+            self.ui.rozbor_historie_scrollArea.setVisible(False)
+           
             return
 
         ######
-        self.ui.scrollAreaWidgetContents.setVisible(True)
+        self.ui.rozbor_historie_scrollArea.setVisible(True)
         data, uspech, klic, salt = load_data(
             self.Přihlášeno.user_dir_path,
             key=self.Přihlášeno.key,
